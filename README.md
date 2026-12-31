@@ -664,7 +664,7 @@ Frontend dan UI/UX berada di bawah tanggung jawab **B** agar tidak ada penantian
 ## 20. Contributors
 
 - **[ItsDannz](https://github.com/ItsDannz)** — maintainer repositori, Tech Lead / Backend & Agent Engineer (A).
-- **Anggota B** — Frontend & UI/UX Engineer; GitHub: _TBD_.
+- **[ajizaenulm](https://github.com/ajizaenulm)** — Frontend & UI/UX Engineer; GitHub: _TBD_.
 - **Anggota C** — Product, Content & QA Lead; GitHub: _TBD_.
 
 Kontribusi mengikuti alur: buat _branch_ fitur → _commit_ dengan pesan jelas → _pull request_ → tinjau oleh minimal satu anggota lain → _merge_ ke `main`.
