@@ -521,33 +521,46 @@ tech-league-27/
 
 ## 15. Team & Division of Work
 
-### Peran
+### Struktur 3 orang: frontend dan UI/UX digabung
+
+Frontend dan UI/UX berada di bawah tanggung jawab **B** agar tidak ada penantian _mockup_ dan _handoff_ desain. **C** beralih ke peran **Product, Content & QA Lead** yang memastikan masalah, alur, konten, dan kualitas—bukan menjadi penghalang coding.
 
 | Kode | Peran | GitHub | Tanggung jawab utama |
 |---|---|---|---|
-| **A** | Tech Lead — Backend & Agent Engineer | [@ItsDannz](https://github.com/ItsDannz) | Skema DB, autentikasi, mesin harga deterministik, orkestrator agen, _tool registry_, penegakan _approval_, adapter _mock_, audit, deployment, pengujian backend |
-| **B** | Full-stack/Frontend Engineer | _TBD_ | Halaman UI, dashboard, simulator, reseller, approval center, _agent timeline_, integrasi API, QA _end-to-end_, operator demo |
-| **C** | UI/UX & Product/Content Lead | _TBD_ | Validasi pengguna, alur & desain UI, _design tokens_, copywriting, poster, video, proposal bagian B–C/F–G, orisinalitas, QA visual |
+| **A** | Tech Lead — Backend & Agent Engineer | [@ItsDannz](https://github.com/ItsDannz) | Skema DB, autentikasi, mesin harga deterministik, orkestrator agen, _tool registry_, penegakan _approval_, adapter _mock_, audit, deployment, pengujian backend; membantu integrasi frontend setelah backend stabil |
+| **B** | **Frontend & UI/UX Engineer** | _TBD_ | Desain antarmuka + implementasi frontend: _design tokens_, komponen, dashboard, simulator, reseller, approval center, _agent timeline_, _error state_, integrasi API, operator demo |
+| **C** | **Product, Content & QA Lead** | _TBD_ | Validasi pengguna, alur & skenario demo, _copywriting_, proposal bagian B–C/F–G, poster (konten), video, orisinalitas, QA fungsional/visual; membantu frontend bila memiliki kemampuan coding |
 
 **Kontributor repositori:** commit awal dan pemeliharaan repositori dilakukan dengan akun **[ItsDannz](https://github.com/ItsDannz)**. Anggota B dan C akan ditambahkan sebagai kontributor setelah nama dan akun GitHub mereka dikonfirmasi.
+
+### Pembagian kerja frontend–UI/UX (B) dan pengawasan produk/QA (C)
+
+- **B memegang keputusan visual dan implementasinya.** B tidak perlu menunggu _mockup_ _high-fidelity_; cukup membuat _design token_ dan komponen dasar, lalu langsung membangun halaman dari kontrak data A.
+- **C tidak menjadi penghalang.** C bekerja paralel pada validasi, _copy_, skenario demo, QA _checklist_, proposal, poster, dan video. C memberikan _design review_ setelah halaman fungsional terbentuk, bukan sebelum B mulai.
+- **A membantu integrasi frontend** setelah backend/agen stabil—misalnya menghubungkan _endpoint_, memperbaiki _state_ yang macet, atau membereskan _bug_ integrasi.
+- **Jika C mampu coding,** C mengambil 1–2 halaman sederhana (misalnya _Monitoring_ atau halaman statis) untuk mengurangi beban B.
+- **Pembatasan beban B:** satu tema saja, tanpa animasi kompleks, peta statis/SVG lebih dulu, dan komponen default shadcn/ui; tidak ada _pixel-perfect_ sebelum alur data benar.
 
 ### RACI artefak lomba
 
 | Artefak | _Responsible_ | _Accountable_ | _Consulted_ | _Informed_ |
 |---|---|---|---|---|
+| UI/UX & frontend | B | B | C, A | Semua |
 | Proposal Teknis | C | C | A, B | Semua |
-| Poster Karya | C | C | B, A | Semua |
+| Poster Karya | B (visual), C (konten & QR) | C | A | Semua |
 | Surat Orisinalitas | C | Ketua tim | A, B | Semua |
 | Repositori + README | A | A | B, C | Semua |
 | Aplikasi Berjalan | A, B | A | C | Semua |
-| Video Demonstrasi | C | C | B, A | Semua |
+| Video Demonstrasi | C (produksi), B (operator) | C | A | Semua |
+| QA akhir | C | C | A, B | Semua |
 | Pitch Deck Final | C | C | A, B | Semua |
 
 ### Prinsip kolaborasi
 
-- **Kontrak lebih dulu, desain menyusul.** A dan B bekerja dari kontrak halaman, data, API, dan status UI; B tidak menunggu _mockup_ *high-fidelity* C.
+- **Kontrak lebih dulu, desain menyusul.** A dan B bekerja dari kontrak halaman, data, API, dan status UI; B tidak menunggu _mockup_ *high-fidelity* C karena UI/UX sudah menyatu di B.
 - **Frontend memakai komponen default** (shadcn/ui) dan data _fixture_/_API mock_ hingga backend siap.
-- **C tidak menjadi penghalang:** C menyiapkan _style tile_, validasi, poster, video, proposal, dan melakukan _design review_ setelah struktur fungsional terbentuk.
+- **C tidak menjadi penghalang:** C menyiapkan validasi, _copy_, QA _checklist_, poster, video, dan proposal; _design review_ dilakukan setelah struktur fungsional terbentuk.
+- **A membantu integrasi frontend** setelah backend stabil; jangan biarkan B menjadi satu-satunya orang yang bisa menyentuh UI.
 - **Stand-up 15 menit** setiap pagi; **QA bersama 30 menit** setiap sore.
 - Semua perubahan skema/API diumumkan ke B dan memperbarui _fixture_ pada hari yang sama.
 - **Code freeze** pada 5 Januari pukul 10.00 WIB; setelah itu hanya perbaikan bug kritis.
@@ -558,13 +571,13 @@ tech-league-27/
 
 | Tanggal | Fokus | Output utama |
 |---|---|---|
-| **Kam, 31 Des 2026** | Kunci _scope_, data, peran, kontrak | 1 brand, 3 SKU, 4 kota, 12 reseller, _wireframe_/_contract_, repo siap |
-| **Jum, 1 Jan 2027** | Fondasi data & mesin harga | Skema + seed, audit kesiapan, kalkulasi _landed cost_ |
-| **Sab, 2 Jan 2027** | Agen membaca & merencanakan | Orkestrator, 6 _tool_ awal, _Agent Timeline_, dashboard kota |
-| **Min, 3 Jan 2027** | Persetujuan & eksekusi | 3 gerbang, skor reseller, alokasi stok, kit PDF |
-| **Sen, 4 Jan 2027** | Stabilisasi & deploy | _Sell-through_, skenario kenaikan ongkir, URL live, **cek pendaftaran sebelum 23.59 WIB** |
-| **Sel, 5 Jan 2027** | _Freeze_ & produksi artefak | Video 3 menit satu _take_, proposal, poster, orisinalitas, README final |
-| **Rab, 6 Jan 2027** | QA akhir & submit | Semua artefak diunggah sebelum **18.00 WIB** (batas resmi 23.59 WIB) |
+| **Kam, 31 Des 2026** | Kunci _scope_, data, peran, kontrak | **A:** repo, skema awal, kontrak API. **B:** _design token_, _app shell_, komponen dasar. **C:** validasi, data 3 kota/3 SKU/12 reseller, _copy_, skenario demo |
+| **Jum, 1 Jan 2027** | Fondasi data & mesin harga | **A:** skema + seed, audit kesiapan, mesin _landed cost_. **B:** halaman Products & Pricing. **C:** draf proposal B–C, QA _checklist_ |
+| **Sab, 2 Jan 2027** | Agen membaca & merencanakan | **A:** orkestrator, 6 _tool_ awal, _fallback_. **B:** Dashboard + _Agent Timeline_. **C:** proposal, poster draf, QA alur |
+| **Min, 3 Jan 2027** | Persetujuan & eksekusi | **A:** 3 gerbang, audit, skor reseller, alokasi stok. **B:** Reseller & Approval Center, PDF kit. **C:** QA alur, poster, _copy_ |
+| **Sen, 4 Jan 2027** | Stabilisasi & deploy | **A:** _sell-through_, skenario kenaikan ongkir, deploy. **B:** Monitoring, _polish_, E2E. **C:** QA menyeluruh, proposal final; **cek pendaftaran sebelum 23.59 WIB** |
+| **Sel, 5 Jan 2027** | _Freeze_ & produksi artefak | **A:** _freeze_ 10.00, seed/demo, bug kritis. **B:** operator demo, tangkapan layar. **C:** video 3 menit satu _take_, poster, orisinalitas, README final |
+| **Rab, 6 Jan 2027** | QA akhir & submit | **A:** cek live app & API. **B:** cek UI akhir. **C:** cek nama file, QR, unggah semua artefak sebelum **18.00 WIB** (batas resmi 23.59 WIB) |
 
 **Checkpoint:**
 
@@ -650,8 +663,8 @@ tech-league-27/
 ## 20. Contributors
 
 - **[ItsDannz](https://github.com/ItsDannz)** — maintainer repositori, Tech Lead / Backend & Agent Engineer (A).
-- **Anggota B** — Full-stack/Frontend Engineer; GitHub: _TBD_.
-- **Anggota C** — UI/UX & Product/Content Lead; GitHub: _TBD_.
+- **Anggota B** — Frontend & UI/UX Engineer; GitHub: _TBD_.
+- **Anggota C** — Product, Content & QA Lead; GitHub: _TBD_.
 
 Kontribusi mengikuti alur: buat _branch_ fitur → _commit_ dengan pesan jelas → _pull request_ → tinjau oleh minimal satu anggota lain → _merge_ ke `main`.
 
