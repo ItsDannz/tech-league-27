@@ -527,9 +527,10 @@ Frontend dan UI/UX berada di bawah tanggung jawab **B** agar tidak ada penantian
 
 | Kode | Peran | GitHub | Tanggung jawab utama |
 |---|---|---|---|
-| **A** | Tech Lead — Backend & Agent Engineer | [@ItsDannz](https://github.com/ItsDannz) | Skema DB, autentikasi, mesin harga deterministik, orkestrator agen, _tool registry_, penegakan _approval_, adapter _mock_, audit, deployment, pengujian backend; membantu integrasi frontend setelah backend stabil |
+| **A** | Tech Lead — Backend | [@ItsDannz](https://github.com/ItsDannz) | Skema DB, autentikasi, mesin harga deterministik, penegakan _approval_, adapter _mock_, audit, deployment, pengujian backend |
 | **B** | **Frontend & UI/UX Engineer** | _TBD_ | Desain antarmuka + implementasi frontend: _design tokens_, komponen, dashboard, simulator, reseller, approval center, _agent timeline_, _error state_, integrasi API, operator demo |
-| **C** | **Product, Content & QA Lead** | _TBD_ | Validasi pengguna, alur & skenario demo, _copywriting_, proposal bagian B–C/F–G, poster (konten), video, orisinalitas, QA fungsional/visual; membantu frontend bila memiliki kemampuan coding |
+| **C** | **Product, Content & QA Lead** | _TBD_ | Validasi pengguna, alur & skenario demo, _copywriting_, proposal bagian B–C/F–G, poster (konten), video, orisinalitas, QA fungsional/visual; membantu frontend bila memiliki kemampuan coding | 
+| **A, B, C** | Agent Engineering | orkestrator agen, _tool registry_ | 
 
 **Kontributor repositori:** commit awal dan pemeliharaan repositori dilakukan dengan akun **[ItsDannz](https://github.com/ItsDannz)**. Anggota B dan C akan ditambahkan sebagai kontributor setelah nama dan akun GitHub mereka dikonfirmasi.
 
