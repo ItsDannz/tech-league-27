@@ -18,6 +18,12 @@ import {
   prepareResellerAllocation,
 } from '@/lib/plans/service';
 import { listAuditLogs } from '@/lib/audit/log';
+import { executePlan } from '@/lib/execution/service';
+import { getSellThroughSummary } from '@/lib/sellthrough/service';
+import { applyFreightSurge } from '@/lib/scenario/freight-surge';
+import { getKitById } from '@/lib/kits/service';
+import { downloadPdfFromStorage } from '@/lib/adapters/storage';
+import { listOutboxMessages } from '@/lib/outbox/service';
 import type { SessionUser } from '@/lib/auth/session';
 
 const enabled = process.env.RUN_DB_TESTS === '1';
@@ -157,4 +163,73 @@ describe.runIf(enabled)('integration: rencana & tiga gerbang', () => {
     expect(secondDetail.plan.status).toBe('rejected');
     expect(viewer.peran).toBe('viewer');
   }, 60_000);
+
+  it('executePlan transaksional, idempoten, kit PDF, outbox, sell-through', async () => {
+    const first = await executePlan({ planId, actor: owner });
+    expect(first.status).toBe('locked');
+    expect(first.allocations.length).toBeGreaterThan(0);
+    expect(first.outboxCount).toBeGreaterThan(0);
+    expect(first.sellThroughCount).toBeGreaterThan(0);
+    expect(first.kits).toHaveLength(3);
+    expect(first.kits.every((kit) => kit.status === 'generated')).toBe(true);
+
+    const kitRow = await scriptSql<{ id: string }[]>`
+      SELECT id FROM launch_kits WHERE plan_id = ${planId} AND status = 'generated' LIMIT 1
+    `;
+    const kit = await getKitById(kitRow[0].id);
+    const pdf = await downloadPdfFromStorage(kit.lokasi_berkas);
+    expect(pdf.subarray(0, 4).toString()).toBe('%PDF');
+
+    const summary = await getSellThroughSummary(planId, owner);
+    expect(summary.rows.length).toBe(first.sellThroughCount);
+    expect(summary.totals.unit_terjual).toBeLessThanOrEqual(summary.totals.unit_teralokasi);
+    const outbox = await listOutboxMessages(planId, owner);
+    expect(outbox).toHaveLength(first.outboxCount);
+
+    const stockRows = await scriptSql<Array<{ product_id: string; reserved: number; stok: number }>>`
+      SELECT p.id AS product_id, COALESCE(SUM(sa.qty) FILTER (WHERE sa.status = 'reserved'), 0)::int AS reserved, p.stok
+      FROM products p
+      LEFT JOIN stock_allocations sa ON sa.product_id = p.id
+      GROUP BY p.id, p.stok
+    `;
+    for (const row of stockRows) {
+      expect(row.reserved).toBeLessThanOrEqual(row.stok);
+    }
+
+    const second = await executePlan({ planId, actor: owner });
+    expect(second.allocations.map((a) => a.id).sort()).toEqual(first.allocations.map((a) => a.id).sort());
+    expect(second.outboxCount).toBe(first.outboxCount);
+    expect(second.sellThroughCount).toBe(first.sellThroughCount);
+  }, 60_000);
+
+  it('applyFreightSurge default Makassar +35%: supersede, revoke, rilis, plan v baru + Gerbang 1', async () => {
+    const surge = await applyFreightSurge({ planId, actor: owner });
+    expect(surge.oldPlanId).toBe(planId);
+    expect(surge.newPlanId).not.toBe(planId);
+    expect(surge.newVersion).toBeGreaterThan(1);
+    expect(surge.rateVersion).toBe(2);
+    expect(surge.recommendation).toBe('price_adjust');
+    expect(surge.gate1.status).toBe('pending');
+    expect(surge.revokedApprovalIds).toHaveLength(3);
+    expect(surge.releasedAllocationIds.length).toBeGreaterThan(0);
+    expect(surge.supersededKitIds).toHaveLength(1);
+    expect(surge.supersededOutboxIds.length).toBeGreaterThan(0);
+
+    const oldDetail = await getPlanDetail(planId, owner);
+    expect(oldDetail.plan.status).toBe('superseded');
+    expect((oldDetail.approvals as Array<{ status: string }>).every((a) => a.status === 'revoked')).toBe(true);
+
+    const newDetail = await getPlanDetail(surge.newPlanId, owner);
+    expect(newDetail.plan.status).toBe('awaiting_approval');
+    expect(newDetail.plan.supersedes_plan_id).toBe(planId);
+    expect(newDetail.approvals).toHaveLength(1);
+    expect((newDetail.approvals[0] as { gerbang: number }).gerbang).toBe(1);
+
+    // Reset demo idempoten di akhir
+    const reset1 = await resetDatabase(scriptSql);
+    const reset2 = await resetDatabase(scriptSql);
+    expect(reset1.products).toBe(3);
+    expect(reset2.products).toBe(3);
+    expect(reset2.resellers).toBe(12);
+  }, 90_000);
 });
