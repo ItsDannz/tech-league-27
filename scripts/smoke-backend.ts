@@ -1,4 +1,4 @@
-import { createScriptSql } from '../db/seed/connection';
+import { createScriptSql, loadLocalEnvFiles } from '../db/seed/connection';
 import { runMigrations } from '../db/seed/migrate';
 import { resetDatabase } from '../db/seed/seed-core';
 import { SEED_BRAND } from '../db/seed/data';
@@ -65,6 +65,7 @@ async function smokeHttp(baseUrl: string, email: string, password: string): Prom
 }
 
 async function main(): Promise<void> {
+  loadLocalEnvFiles();
   const skipHttp = process.env.SMOKE_SKIP_HTTP === '1';
   const allowFailedKits = process.env.SMOKE_ALLOW_FAILED_KITS === '1';
   const baseUrl = (process.env.SMOKE_BASE_URL ?? 'http://localhost:3000').replace(/\/$/, '');
