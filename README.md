@@ -431,7 +431,7 @@ Supabase Postgres + Auth + Storage
 
 ### Entitas data utama
 
-Entitas backend mengikuti `docs/backend-plan.md` §5 dan CDM `docs/diagrams/cdm.drawio`; model fisik (kolom, tipe, PK/FK, constraint) ada di `docs/diagrams/pdm.drawio`.
+Entitas backend mengikuti `docs/backend-plan.md` §5 dan CDM `docs/diagrams/cdm.drawio`; model fisik (kolom, tipe, PK/FK, constraint) ada di `docs/diagrams/pdm.drawio`. Diagram lain (use case, activity, DFD, sequence) ada di `docs/diagrams/`, dan PNG hasil ekspor seluruh halaman tersedia di `docs/diagrams/images/`.
 
 | Entitas | Fungsi |
 |---|---|
