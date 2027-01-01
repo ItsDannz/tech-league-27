@@ -1,6 +1,7 @@
 import { getSql } from '@/lib/db/client';
 import { AppError } from '@/lib/http/response';
 import type { SessionUser } from '@/lib/auth/session';
+import { getActiveRate } from '@/lib/adapters/logistics';
 import { computePricing, type PricingResult } from './engine';
 import type { PricingSimulateInput } from '@/lib/validation/pricing';
 
@@ -18,13 +19,6 @@ interface BrandPricingRow {
   target_margin_brand_bps: number;
   margin_reseller_min_bps: number;
   margin_reseller_max_bps: number;
-}
-
-interface RateRow {
-  tarif_per_kg: number;
-  minimum_charge: number;
-  asuransi_bps: number;
-  handling_fee: number;
 }
 
 export async function simulatePricing(
@@ -53,16 +47,7 @@ export async function simulatePricing(
   const brand = brandRows[0];
   if (!brand) throw new AppError('NOT_FOUND', 'Brand tidak ditemukan.');
 
-  const rateRows = await sql<RateRow[]>`
-    SELECT tarif_per_kg, minimum_charge, asuransi_bps, handling_fee
-    FROM logistics_rates
-    WHERE origin_city_id = ${brand.kota_asal_id}
-      AND destination_city_id = ${input.city_id}
-      AND aktif = true
-    ORDER BY versi_tarif DESC
-    LIMIT 1
-  `;
-  const rate = rateRows[0];
+  const rate = await getActiveRate(brand.kota_asal_id, input.city_id);
   if (!rate) {
     throw new AppError('NOT_FOUND', 'Tarif logistik aktif untuk kota tujuan tidak ditemukan.');
   }

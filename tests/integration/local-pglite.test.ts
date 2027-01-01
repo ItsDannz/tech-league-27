@@ -10,6 +10,8 @@ import { closeSql, getSql } from '@/lib/db/client';
 import type { SessionUser } from '@/lib/auth/session';
 import { getBrand, getCities, getProducts, getResellers } from '@/lib/catalog/service';
 import { simulatePricing } from '@/lib/pricing/service';
+import { audit as auditReadinessService } from '@/lib/readiness/service';
+import { getActiveRates } from '@/lib/adapters/logistics';
 import {
   getPlanDetail,
   listPlans,
@@ -121,6 +123,14 @@ describe('integration lokal (PGlite) — alur penuh backend', () => {
     });
     expect(pricing.landed_cost).toBe(30103);
     expect(pricing.meets_target).toBe(true);
+
+    const readinessResult = await auditReadinessService(SEED_PRODUCTS[0].id, surabaya.id, {
+      asOf: '2027-01-01',
+    });
+    expect(readinessResult.lolos).toBe(true);
+
+    const activeRates = await getActiveRates({ originCityId: SEED_CITIES[0].id });
+    expect(activeRates).toHaveLength(3);
 
     const audit = await listAuditLogs(getSql(), undefined);
     expect(Array.isArray(audit)).toBe(true);
