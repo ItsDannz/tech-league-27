@@ -8,7 +8,10 @@
     "build": "next build",
     "start": "next start",
     "typecheck": "tsc --noEmit",
-    "test": "vitest run"
+    "test": "vitest run",
+    "db:migrate": "tsx scripts/db-migrate.ts",
+    "db:seed": "tsx db/seed/seed.ts",
+    "db:reset": "tsx db/seed/reset.ts"
   },
   "dependencies": {
     "@supabase/ssr": "0.12.7",
@@ -23,6 +26,7 @@
     "@types/node": "26.6.12",
     "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
+    "tsx": "4.23.18",
     "typescript": "6.0.3",
     "vitest": "5.1.2"
   }
