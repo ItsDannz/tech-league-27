@@ -154,3 +154,13 @@ Sumber: [`../usecase.drawio`](../usecase.drawio) · 2 halaman
 |---|---|---|
 | 01 | Use Case Diagram | [usecase/01-use-case-diagram.png](usecase/01-use-case-diagram.png) |
 | 02 | Daftar Use Case & Fitur | [usecase/02-daftar-use-case-fitur.png](usecase/02-daftar-use-case-fitur.png) |
+
+## ERD (Entity Relationship Diagram)
+
+Sumber: [`../erd.drawio`](../erd.drawio) · 3 halaman
+
+| # | Halaman | Gambar |
+|---|---|---|
+| 01 | ERD Backend | [erd/01-erd-backend.png](erd/01-erd-backend.png) |
+| 02 | ERD AI Engineering | [erd/02-erd-ai-engineering.png](erd/02-erd-ai-engineering.png) |
+| 03 | Daftar Relasi & Kardinalitas | [erd/03-daftar-relasi-kardinalitas.png](erd/03-daftar-relasi-kardinalitas.png) |
