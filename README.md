@@ -431,25 +431,33 @@ Supabase Postgres + Auth + Storage
 
 ### Entitas data utama
 
+Entitas backend mengikuti `docs/backend-plan.md` §5 dan CDM `docs/diagrams/cdm.drawio`; model fisik (kolom, tipe, PK/FK, constraint) ada di `docs/diagrams/pdm.drawio`.
+
 | Entitas | Fungsi |
 |---|---|
 | `users` | Akun demo, peran, dan kontrol akses |
-| `brands` | Profil brand, kota asal, target ekspansi |
+| `brands` | Profil brand, kota asal, target margin ekspansi |
 | `products` | SKU, HPP, stok, masa simpan, komposisi |
 | `product_documents` | Izin, label, sertifikat, bukti klaim |
-| `cities` | Kota asal/tujuan, profil pasar, skor |
-| `logistics_rates` | Tarif, asuransi, _lead time_, tanggal berlaku |
-| `pricing_scenarios` | Skenario harga, margin, asumsi biaya |
-| `reseller_applicants` | Pendaftar reseller dan hasil penilaian |
-| `reseller_terms` | Skema komisi/konsinyasi yang disetujui |
-| `city_launch_plans` | Urutan kota, paket peluncuran, rekomendasi |
-| `stock_allocations` | Alokasi stok awal dan kebutuhan kas |
-| `sell_through` | Penjualan, stok, aktivitas reseller |
-| `agent_runs` / `agent_steps` | Satu eksekusi agen dan _trace_ langkah |
-| `approvals` | Tiga gerbang persetujuan dan keputusan |
-| `outbox_messages` | Email/notifikasi/_webhook_ _mock_ |
-| `audit_logs` | Jejak audit |
+| `cities` | Kota asal/tujuan, faktor pasar, skor dasar |
+| `city_requirements` | Aturan kesiapan per kota yang merujuk `knowledge_sources` |
+| `logistics_rates` | Tarif, asuransi, _lead time_, versi, dan status aktif |
+| `resellers` | Calon reseller/mitra lokal: kapasitas, rekam jejak, status |
+| `reseller_terms` | Skema komisi/konsinyasi per reseller yang disetujui pada Gerbang 3 |
 | `knowledge_sources` | Checklist izin, aturan, dan sumber pengetahuan |
+| `launch_plans` | Versi rencana, status, urutan kota, rekomendasi, _supersedes_ |
+| `approvals` | Tiga gerbang persetujuan, `snapshot_hash`, payload, keputusan |
+| `audit_logs` | Jejak audit aktor, aksi, nilai sebelum/sesudah, bukti |
+| `readiness_audits` | Hasil audit kesiapan per rencana, SKU, dan kota |
+| `pricing_scenarios` | Harga _landed_, margin, asumsi tarif per rencana/SKU/kota |
+| `city_scores` | Skor prioritas kota per rencana |
+| `reseller_scores` | Skor dan peringkat reseller per rencana |
+| `stock_allocations` | Alokasi stok dan kebutuhan kas per rencana/reseller/SKU |
+| `launch_kits` | Kit peluncuran kota (PDF) dan statusnya |
+| `outbox_messages` | Email/notifikasi/_webhook_ _mock_ |
+| `sell_through` | Penjualan sintetis dan rekap per rencana/reseller/kota/SKU |
+
+Tabel milik AI Engineering (`agent_runs`, `agent_steps`, `localizations`) berada di luar CDM backend dan didokumentasikan di `docs/diagrams/cdm-ai-engineering.drawio`.
 
 ### Non-functional requirements
 
