@@ -3,7 +3,7 @@ import { getSql } from '@/lib/db/client';
 import { AppError } from '@/lib/http/response';
 import { writeAuditLog } from '@/lib/audit/log';
 import type { SessionUser, Peran } from '@/lib/auth/session';
-import { computeGateSnapshotHash, type GateNumber } from './snapshot';
+import { computeGateSnapshotHash, parseJsonValue, type GateNumber } from './snapshot';
 
 type ApprovalStatus = 'pending' | 'approved' | 'rejected' | 'revoked' | 'superseded';
 
@@ -121,7 +121,7 @@ async function verifyChainForGate(
     }
     const expected = computeGateSnapshotHash({
       gate: gate as GateNumber,
-      payload: row.isi_persetujuan,
+      payload: parseJsonValue(row.isi_persetujuan),
       previousHash,
     });
     if (expected !== row.snapshot_hash) {

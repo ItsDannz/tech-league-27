@@ -36,6 +36,19 @@ export function canonicalize(value: unknown): string {
   return JSON.stringify(normalize(value));
 }
 
+
+/** Normalisasi nilai JSON/JSONB yang bisa datang sebagai string (driver tertentu) atau objek. */
+export function parseJsonValue<T = unknown>(value: unknown): T {
+  if (typeof value === 'string') {
+    try {
+      return JSON.parse(value) as T;
+    } catch {
+      return value as T;
+    }
+  }
+  return value as T;
+}
+
 export function sha256Hex(value: string): string {
   return createHash('sha256').update(value).digest('hex');
 }

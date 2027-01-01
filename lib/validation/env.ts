@@ -15,6 +15,6 @@ export const serverEnvSchema = z.object({
 
 export type ServerEnv = z.infer<typeof serverEnvSchema>;
 
-export function parseServerEnv(input: NodeJS.ProcessEnv = process.env): ServerEnv {
+export function parseServerEnv(input: Record<string, string | undefined> = process.env): ServerEnv {
   return serverEnvSchema.parse(input);
 }

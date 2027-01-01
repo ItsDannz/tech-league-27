@@ -563,58 +563,46 @@ export async function getPlanDetail(
   const plan = plans[0];
   if (!plan) throw new AppError('NOT_FOUND', 'Rencana tidak ditemukan.');
 
-  const [
-    readiness,
-    pricing,
-    cityScores,
-    resellerScores,
-    terms,
-    allocations,
-    kits,
-    sellThrough,
-    approvals,
-  ] = await Promise.all([
-    sql<Array<Record<string, unknown>>>`
-      SELECT id, plan_id, product_id, city_id, lolos, temuan, ringkasan
-      FROM readiness_audits WHERE plan_id = ${planId} ORDER BY product_id, city_id
-    `,
-    sql<Array<Record<string, unknown>>>`
-      SELECT id, plan_id, product_id, city_id, hpp, biaya_kemasan, ongkir_unit, asuransi,
-             handling, fulfillment, landed_cost, reseller_price, srp, margin_brand_bps,
-             margin_reseller_bps, meets_target, asumsi_tarif
-      FROM pricing_scenarios WHERE plan_id = ${planId} ORDER BY product_id, city_id
-    `,
-    sql<Array<Record<string, unknown>>>`
-      SELECT id, plan_id, city_id, skor_total::float8 AS skor_total, rincian_faktor, alasan
-      FROM city_scores WHERE plan_id = ${planId} ORDER BY skor_total DESC
-    `,
-    sql<Array<Record<string, unknown>>>`
-      SELECT id, plan_id, reseller_id, skor_total::float8 AS skor_total,
-             rincian_faktor, peringkat, direkomendasikan, alasan
-      FROM reseller_scores WHERE plan_id = ${planId} ORDER BY reseller_id, peringkat
-    `,
-    sql<ResellerTermDto[]>`
-      SELECT id, plan_id, reseller_id, skema, komisi_bps, catatan, status
-      FROM reseller_terms WHERE plan_id = ${planId} ORDER BY reseller_id
-    `,
-    sql<Array<Record<string, unknown>>>`
-      SELECT id, plan_id, reseller_id, city_id, product_id, qty, status, landed_cost, dibuat_pada
-      FROM stock_allocations WHERE plan_id = ${planId} ORDER BY reseller_id, product_id
-    `,
-    sql<Array<Record<string, unknown>>>`
-      SELECT id, plan_id, city_id, versi, lokasi_berkas, checksum, status, dibuat_pada
-      FROM launch_kits WHERE plan_id = ${planId} ORDER BY city_id, versi DESC
-    `,
-    sql<Array<Record<string, unknown>>>`
-      SELECT id, plan_id, reseller_id, city_id, product_id, periode, unit_teralokasi, unit_terjual
-      FROM sell_through WHERE plan_id = ${planId} ORDER BY reseller_id, product_id, periode
-    `,
-    sql<Array<Record<string, unknown>>>`
-      SELECT id, plan_id, gerbang, versi_kejadian, status, snapshot_hash, isi_persetujuan,
-             dibuat_pada, diputuskan_pada, diputuskan_oleh, komentar_keputusan, alasan_pencabutan
-      FROM approvals WHERE plan_id = ${planId} ORDER BY gerbang ASC, versi_kejadian DESC
-    `,
-  ]);
+  const readiness = await sql<Array<Record<string, unknown>>>`
+    SELECT id, plan_id, product_id, city_id, lolos, temuan, ringkasan
+    FROM readiness_audits WHERE plan_id = ${planId} ORDER BY product_id, city_id
+  `;
+  const pricing = await sql<Array<Record<string, unknown>>>`
+    SELECT id, plan_id, product_id, city_id, hpp, biaya_kemasan, ongkir_unit, asuransi,
+           handling, fulfillment, landed_cost, reseller_price, srp, margin_brand_bps,
+           margin_reseller_bps, meets_target, asumsi_tarif
+    FROM pricing_scenarios WHERE plan_id = ${planId} ORDER BY product_id, city_id
+  `;
+  const cityScores = await sql<Array<Record<string, unknown>>>`
+    SELECT id, plan_id, city_id, skor_total::float8 AS skor_total, rincian_faktor, alasan
+    FROM city_scores WHERE plan_id = ${planId} ORDER BY skor_total DESC
+  `;
+  const resellerScores = await sql<Array<Record<string, unknown>>>`
+    SELECT id, plan_id, reseller_id, skor_total::float8 AS skor_total,
+           rincian_faktor, peringkat, direkomendasikan, alasan
+    FROM reseller_scores WHERE plan_id = ${planId} ORDER BY reseller_id, peringkat
+  `;
+  const terms = await sql<ResellerTermDto[]>`
+    SELECT id, plan_id, reseller_id, skema, komisi_bps, catatan, status
+    FROM reseller_terms WHERE plan_id = ${planId} ORDER BY reseller_id
+  `;
+  const allocations = await sql<Array<Record<string, unknown>>>`
+    SELECT id, plan_id, reseller_id, city_id, product_id, qty, status, landed_cost, dibuat_pada
+    FROM stock_allocations WHERE plan_id = ${planId} ORDER BY reseller_id, product_id
+  `;
+  const kits = await sql<Array<Record<string, unknown>>>`
+    SELECT id, plan_id, city_id, versi, lokasi_berkas, checksum, status, dibuat_pada
+    FROM launch_kits WHERE plan_id = ${planId} ORDER BY city_id, versi DESC
+  `;
+  const sellThrough = await sql<Array<Record<string, unknown>>>`
+    SELECT id, plan_id, reseller_id, city_id, product_id, periode, unit_teralokasi, unit_terjual
+    FROM sell_through WHERE plan_id = ${planId} ORDER BY reseller_id, product_id, periode
+  `;
+  const approvals = await sql<Array<Record<string, unknown>>>`
+    SELECT id, plan_id, gerbang, versi_kejadian, status, snapshot_hash, isi_persetujuan,
+           dibuat_pada, diputuskan_pada, diputuskan_oleh, komentar_keputusan, alasan_pencabutan
+    FROM approvals WHERE plan_id = ${planId} ORDER BY gerbang ASC, versi_kejadian DESC
+  `;
 
   return {
     plan,
