@@ -70,7 +70,7 @@ Repositori ini adalah dokumentasi hidup dan basis kode untuk aplikasi web B2B ya
 | **Live app** | _Menyusul setelah deployment_ |
 | **Video demonstrasi** | _Menyusul setelah produksi video_ |
 | **Lisensi** | MIT — lihat [LICENSE](LICENSE) |
-| **Kontributor repositori** | [@ItsDannz](https://github.com/ItsDannz) |
+| **Kontributor repositori** | [@ItsDannz](https://github.com/ItsDannz), [@ajizaenulm](https://github.com/ajizaenulm) |
 
 ### Ringkasan eksekutif
 
@@ -528,11 +528,11 @@ Frontend dan UI/UX berada di bawah tanggung jawab **B** agar tidak ada penantian
 | Kode | Peran | GitHub | Tanggung jawab utama |
 |---|---|---|---|
 | **A** | Tech Lead — Backend | [@ItsDannz](https://github.com/ItsDannz) | Skema DB, autentikasi, mesin harga deterministik, penegakan _approval_, adapter _mock_, audit, deployment, pengujian backend |
-| **B** | **Frontend & UI/UX Engineer** | _TBD_ | Desain antarmuka + implementasi frontend: _design tokens_, komponen, dashboard, simulator, reseller, approval center, _agent timeline_, _error state_, integrasi API, operator demo |
+| **B** | **Frontend & UI/UX Engineer** | [@ajizaenulm](https://github.com/ajizaenulm) | Desain antarmuka + implementasi frontend: _design tokens_, komponen, dashboard, simulator, reseller, approval center, _agent timeline_, _error state_, integrasi API, operator demo |
 | **C** | **Product, Content & QA Lead** | _TBD_ | Validasi pengguna, alur & skenario demo, _copywriting_, proposal bagian B–C/F–G, poster (konten), video, orisinalitas, QA fungsional/visual; membantu frontend bila memiliki kemampuan coding | 
 | **A, B, C** | Agent Engineering | orkestrator agen, _tool registry_ | 
 
-**Kontributor repositori:** commit awal dan pemeliharaan repositori dilakukan dengan akun **[ItsDannz](https://github.com/ItsDannz)**. Anggota B dan C akan ditambahkan sebagai kontributor setelah nama dan akun GitHub mereka dikonfirmasi.
+**Kontributor repositori:** commit awal dan pemeliharaan repositori dilakukan dengan akun **[ItsDannz](https://github.com/ItsDannz)** bersama kontributor **[ajizaenulm](https://github.com/ajizaenulm)** (Anggota B). Anggota C akan ditambahkan sebagai kontributor setelah nama dan akun GitHub-nya dikonfirmasi.
 
 ### Pembagian kerja frontend–UI/UX (B) dan pengawasan produk/QA (C)
 
@@ -664,7 +664,7 @@ Frontend dan UI/UX berada di bawah tanggung jawab **B** agar tidak ada penantian
 ## 20. Contributors
 
 - **[ItsDannz](https://github.com/ItsDannz)** — maintainer repositori, Tech Lead / Backend & Agent Engineer (A).
-- **[ajizaenulm](https://github.com/ajizaenulm)** — Frontend & UI/UX Engineer; GitHub: _TBD_.
+- **[ajizaenulm](https://github.com/ajizaenulm)** — Frontend & UI/UX Engineer & Agent Engineer (B).
 - **Anggota C** — Product, Content & QA Lead; GitHub: _TBD_.
 
 Kontribusi mengikuti alur: buat _branch_ fitur → _commit_ dengan pesan jelas → _pull request_ → tinjau oleh minimal satu anggota lain → _merge_ ke `main`.
