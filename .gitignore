@@ -1,2 +1,25 @@
+# dependencies
+node_modules/
+
+# next.js
+.next/
+out/
+
+# env & secret
+.env
+.env.local
+.env.*.local
+
+# build & test artifacts
+dist/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+
+# misc
+.DS_Store
+npm-debug.log*
+*.log
+
 # Local competition rules & references (do not push to public GitHub)
 competition-rules/

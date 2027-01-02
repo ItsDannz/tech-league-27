@@ -1,0 +1,492 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" modified="2027-01-01T00:00:00.000Z" agent="OpenCode" version="24.0.0" type="device" pages="2">
+  <diagram id="cdm-backend" name="CDM Backend">
+    <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3500" pageHeight="1430" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="&lt;div style=&quot;font-size:22px;font-weight:bold;color:#0f172a;&quot;&gt;CDM — Lintasara Nasional (Backend)&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#475569;margin-top:4px;&quot;&gt;Conceptual Data Model · 21 entitas · 39 relasi · tanpa tipe data dan tanpa kolom FK · ◆ = identifier (UID) · data 100% sintetis&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="40" y="10" width="2200" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="zone_master" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#cbd5e1;dashed=1;dashPattern=6 4;arcSize=2;" vertex="1" parent="1">
+          <mxGeometry x="20" y="70" width="1120" height="1005" as="geometry" />
+        </mxCell>
+        <mxCell id="zone_master_label" value="MASTER &amp; REFERENSI" style="text;html=1;align=left;verticalAlign=middle;fontSize=12;fontStyle=1;fontColor=#64748b;" vertex="1" parent="1">
+          <mxGeometry x="40" y="76" width="1080" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="zone_gov" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#cbd5e1;dashed=1;dashPattern=6 4;arcSize=2;" vertex="1" parent="1">
+          <mxGeometry x="1320" y="300" width="360" height="1084" as="geometry" />
+        </mxCell>
+        <mxCell id="zone_gov_label" value="RENCANA &amp; PERSETUJUAN" style="text;html=1;align=left;verticalAlign=middle;fontSize=12;fontStyle=1;fontColor=#64748b;" vertex="1" parent="1">
+          <mxGeometry x="1340" y="308" width="320" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="zone_art" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#cbd5e1;dashed=1;dashPattern=6 4;arcSize=2;" vertex="1" parent="1">
+          <mxGeometry x="1920" y="70" width="1540" height="1220" as="geometry" />
+        </mxCell>
+        <mxCell id="zone_art_label" value="ARTEFAK RENCANA, PERSETUJUAN &amp; HASIL" style="text;html=1;align=left;verticalAlign=middle;fontSize=12;fontStyle=1;fontColor=#64748b;" vertex="1" parent="1">
+          <mxGeometry x="1940" y="76" width="1500" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="e_users" value="users — Pengguna" style="swimlane;fontStyle=1;align=left;spacingLeft=8;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;swimlaneFillColor=#ffffff;fillColor=#ede9fe;strokeColor=#6d28d9;fontColor=#4c1d95;fontSize=12;swimlaneLine=1;rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1350" y="410" width="300" height="106" as="geometry" />
+        </mxCell>
+        <mxCell id="e_users_attrs" value="&lt;div style=&quot;font-family:Helvetica;font-size:11px;line-height:17px;color:#0f172a;text-align:left;&quot;&gt;&lt;div&gt;&lt;b&gt;◆ id&lt;/b&gt;&lt;/div&gt;&lt;div&gt;email&lt;/div&gt;&lt;div&gt;nama&lt;/div&gt;&lt;div&gt;peran (owner|admin|viewer)&lt;/div&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Helvetica;html=1;whiteSpace=wrap;" vertex="1" parent="e_users">
+          <mxGeometry x="0" y="30" width="300" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="e_brands" value="brands — Brand" style="swimlane;fontStyle=1;align=left;spacingLeft=8;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;swimlaneFillColor=#ffffff;fillColor=#dbeafe;strokeColor=#1d4ed8;fontColor=#1e3a8a;fontSize=12;swimlaneLine=1;rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="400" y="150" width="300" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="e_brands_attrs" value="&lt;div style=&quot;font-family:Helvetica;font-size:11px;line-height:17px;color:#0f172a;text-align:left;&quot;&gt;&lt;div&gt;&lt;b&gt;◆ id&lt;/b&gt;&lt;/div&gt;&lt;div&gt;nama_brand&lt;/div&gt;&lt;div&gt;target_margin_brand_bps&lt;/div&gt;&lt;div&gt;margin_reseller_min_bps&lt;/div&gt;&lt;div&gt;margin_reseller_max_bps&lt;/div&gt;&lt;div&gt;catatan&lt;/div&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Helvetica;html=1;whiteSpace=wrap;" vertex="1" parent="e_brands">
+          <mxGeometry x="0" y="30" width="300" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="e_cities" value="cities — Kota" style="swimlane;fontStyle=1;align=left;spacingLeft=8;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;swimlaneFillColor=#ffffff;fillColor=#dbeafe;strokeColor=#1d4ed8;fontColor=#1e3a8a;fontSize=12;swimlaneLine=1;rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="800" y="470" width="300" height="225" as="geometry" />
+        </mxCell>
+        <mxCell id="e_cities_attrs" value="&lt;div style=&quot;font-family:Helvetica;font-size:11px;line-height:17px;color:#0f172a;text-align:left;&quot;&gt;&lt;div&gt;&lt;b&gt;◆ id&lt;/b&gt;&lt;/div&gt;&lt;div&gt;nama_kota&lt;/div&gt;&lt;div&gt;provinsi&lt;/div&gt;&lt;div&gt;pulau&lt;/div&gt;&lt;div&gt;is_origin&lt;/div&gt;&lt;div&gt;skor_permintaan&lt;/div&gt;&lt;div&gt;skor_kompetisi&lt;/div&gt;&lt;div&gt;skor_kekuatan_kanal&lt;/div&gt;&lt;div&gt;skor_kepadatan_mitra&lt;/div&gt;&lt;div&gt;skor_keterjangkauan_logistik&lt;/div&gt;&lt;div&gt;catatan&lt;/div&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Helvetica;html=1;whiteSpace=wrap;" vertex="1" parent="e_cities">
+          <mxGeometry x="0" y="30" width="300" height="195" as="geometry" />
+        </mxCell>
+        <mxCell id="e_products" value="products — Produk (SKU)" style="swimlane;fontStyle=1;align=left;spacingLeft=8;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;swimlaneFillColor=#ffffff;fillColor=#dbeafe;strokeColor=#1d4ed8;fontColor=#1e3a8a;fontSize=12;swimlaneLine=1;rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="400" y="330" width="300" height="208" as="geometry" />
+        </mxCell>
+        <mxCell id="e_products_attrs" value="&lt;div style=&quot;font-family:Helvetica;font-size:11px;line-height:17px;color:#0f172a;text-align:left;&quot;&gt;&lt;div&gt;&lt;b&gt;◆ id&lt;/b&gt;&lt;/div&gt;&lt;div&gt;sku&lt;/div&gt;&lt;div&gt;nama_produk&lt;/div&gt;&lt;div&gt;kategori&lt;/div&gt;&lt;div&gt;hpp&lt;/div&gt;&lt;div&gt;packaging_cost&lt;/div&gt;&lt;div&gt;berat_gram&lt;/div&gt;&lt;div&gt;masa_simpan_hari&lt;/div&gt;&lt;div&gt;stok&lt;/div&gt;&lt;div&gt;teks_klaim&lt;/div&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Helvetica;html=1;whiteSpace=wrap;" vertex="1" parent="e_products">
+          <mxGeometry x="0" y="30" width="300" height="178" as="geometry" />
+        </mxCell>
+        <mxCell id="e_product_documents" value="product_documents — Dokumen Produk" style="swimlane;fontStyle=1;align=left;spacingLeft=8;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;swimlaneFillColor=#ffffff;fillColor=#dbeafe;strokeColor=#1d4ed8;fontColor=#1e3a8a;fontSize=12;swimlaneLine=1;rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="400" y="590" width="300" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="e_product_documents_attrs" value="&lt;div style=&quot;font-family:Helvetica;font-size:11px;line-height:17px;color:#0f172a;text-align:left;&quot;&gt;&lt;div&gt;&lt;b&gt;◆ id&lt;/b&gt;&lt;/div&gt;&lt;div&gt;jenis_dokumen&lt;/div&gt;&lt;div&gt;status&lt;/div&gt;&lt;div&gt;nomor_dokumen_mock&lt;/div&gt;&lt;div&gt;berlaku_sampai&lt;/div&gt;&lt;div&gt;catatan&lt;/div&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Helvetica;html=1;whiteSpace=wrap;" vertex="1" parent="e_product_documents">
+          <mxGeometry x="0" y="30" width="300" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="e_knowledge_sources" value="knowledge_sources — Sumber Aturan" style="swimlane;fontStyle=1;align=left;spacingLeft=8;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;swimlaneFillColor=#ffffff;fillColor=#dbeafe;strokeColor=#1d4ed8;fontColor=#1e3a8a;fontSize=12;swimlaneLine=1;rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="150" width="300" height="157" as="geometry" />
+        </mxCell>
+        <mxCell id="e_knowledge_sources_attrs" value="&lt;div style=&quot;font-family:Helvetica;font-size:11px;line-height:17px;color:#0f172a;text-align:left;&quot;&gt;&lt;div&gt;&lt;b&gt;◆ id&lt;/b&gt;&lt;/div&gt;&lt;div&gt;topik&lt;/div&gt;&lt;div&gt;judul&lt;/div&gt;&lt;div&gt;ringkasan_aturan&lt;/div&gt;&lt;div&gt;tipe_sumber&lt;/div&gt;&lt;div&gt;versi&lt;/div&gt;&lt;div&gt;catatan&lt;/div&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Helvetica;html=1;whiteSpace=wrap;" vertex="1" parent="e_knowledge_sources">
+          <mxGeometry x="0" y="30" width="300" height="127" as="geometry" />
+        </mxCell>
+        <mxCell id="e_city_requirements" value="city_requirements — Persyaratan Kota" style="swimlane;fontStyle=1;align=left;spacingLeft=8;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;swimlaneFillColor=#ffffff;fillColor=#dbeafe;strokeColor=#1d4ed8;fontColor=#1e3a8a;fontSize=12;swimlaneLine=1;rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="350" width="300" height="123" as="geometry" />
+        </mxCell>
+        <mxCell id="e_city_requirements_attrs" value="&lt;div style=&quot;font-family:Helvetica;font-size:11px;line-height:17px;color:#0f172a;text-align:left;&quot;&gt;&lt;div&gt;&lt;b&gt;◆ id&lt;/b&gt;&lt;/div&gt;&lt;div&gt;jenis_aturan&lt;/div&gt;&lt;div&gt;deskripsi&lt;/div&gt;&lt;div&gt;wajib&lt;/div&gt;&lt;div&gt;catatan&lt;/div&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Helvetica;html=1;whiteSpace=wrap;" vertex="1" parent="e_city_requirements">
+          <mxGeometry x="0" y="30" width="300" height="93" as="geometry" />
+        </mxCell>
+        <mxCell id="e_logistics_rates" value="logistics_rates — Tarif Logistik (mock)" style="swimlane;fontStyle=1;align=left;spacingLeft=8;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;swimlaneFillColor=#ffffff;fillColor=#dbeafe;strokeColor=#1d4ed8;fontColor=#1e3a8a;fontSize=12;swimlaneLine=1;rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="400" y="800" width="300" height="191" as="geometry" />
+        </mxCell>
+        <mxCell id="e_logistics_rates_attrs" value="&lt;div style=&quot;font-family:Helvetica;font-size:11px;line-height:17px;color:#0f172a;text-align:left;&quot;&gt;&lt;div&gt;&lt;b&gt;◆ id&lt;/b&gt;&lt;/div&gt;&lt;div&gt;versi_tarif&lt;/div&gt;&lt;div&gt;tarif_per_kg&lt;/div&gt;&lt;div&gt;minimum_charge&lt;/div&gt;&lt;div&gt;asuransi_bps&lt;/div&gt;&lt;div&gt;handling_fee&lt;/div&gt;&lt;div&gt;lead_time_hari&lt;/div&gt;&lt;div&gt;aktif&lt;/div&gt;&lt;div&gt;label_sumber&lt;/div&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Helvetica;html=1;whiteSpace=wrap;" vertex="1" parent="e_logistics_rates">
+          <mxGeometry x="0" y="30" width="300" height="161" as="geometry" />
+        </mxCell>
+        <mxCell id="e_resellers" value="resellers — Calon Reseller" style="swimlane;fontStyle=1;align=left;spacingLeft=8;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;swimlaneFillColor=#ffffff;fillColor=#dbeafe;strokeColor=#1d4ed8;fontColor=#1e3a8a;fontSize=12;swimlaneLine=1;rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="800" y="830" width="300" height="208" as="geometry" />
+        </mxCell>
+        <mxCell id="e_resellers_attrs" value="&lt;div style=&quot;font-family:Helvetica;font-size:11px;line-height:17px;color:#0f172a;text-align:left;&quot;&gt;&lt;div&gt;&lt;b&gt;◆ id&lt;/b&gt;&lt;/div&gt;&lt;div&gt;nama_reseller&lt;/div&gt;&lt;div&gt;tipe&lt;/div&gt;&lt;div&gt;kapasitas_unit_per_bulan&lt;/div&gt;&lt;div&gt;rekam_jejak&lt;/div&gt;&lt;div&gt;ketersediaan_gudang&lt;/div&gt;&lt;div&gt;termin_pembayaran_hari&lt;/div&gt;&lt;div&gt;responsivitas&lt;/div&gt;&lt;div&gt;kontak_mock&lt;/div&gt;&lt;div&gt;status&lt;/div&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Helvetica;html=1;whiteSpace=wrap;" vertex="1" parent="e_resellers">
+          <mxGeometry x="0" y="30" width="300" height="178" as="geometry" />
+        </mxCell>
+        <mxCell id="e_reseller_terms" value="reseller_terms — Skema Reseller" style="swimlane;fontStyle=1;align=left;spacingLeft=8;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;swimlaneFillColor=#ffffff;fillColor=#ede9fe;strokeColor=#6d28d9;fontColor=#4c1d95;fontSize=12;swimlaneLine=1;rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="2350" y="300" width="300" height="123" as="geometry" />
+        </mxCell>
+        <mxCell id="e_reseller_terms_attrs" value="&lt;div style=&quot;font-family:Helvetica;font-size:11px;line-height:17px;color:#0f172a;text-align:left;&quot;&gt;&lt;div&gt;&lt;b&gt;◆ id&lt;/b&gt;&lt;/div&gt;&lt;div&gt;skema (komisi|konsinyasi)&lt;/div&gt;&lt;div&gt;komisi_bps&lt;/div&gt;&lt;div&gt;catatan&lt;/div&gt;&lt;div&gt;status (draft|approved|superseded)&lt;/div&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Helvetica;html=1;whiteSpace=wrap;" vertex="1" parent="e_reseller_terms">
+          <mxGeometry x="0" y="30" width="300" height="93" as="geometry" />
+        </mxCell>
+        <mxCell id="e_launch_plans" value="launch_plans — Rencana Peluncuran" style="swimlane;fontStyle=1;align=left;spacingLeft=8;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;swimlaneFillColor=#ffffff;fillColor=#ede9fe;strokeColor=#6d28d9;fontColor=#4c1d95;fontSize=12;swimlaneLine=1;rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1350" y="650" width="300" height="208" as="geometry" />
+        </mxCell>
+        <mxCell id="e_launch_plans_attrs" value="&lt;div style=&quot;font-family:Helvetica;font-size:11px;line-height:17px;color:#0f172a;text-align:left;&quot;&gt;&lt;div&gt;&lt;b&gt;◆ id&lt;/b&gt;&lt;/div&gt;&lt;div&gt;versi&lt;/div&gt;&lt;div&gt;status&lt;/div&gt;&lt;div&gt;urutan_kota&lt;/div&gt;&lt;div&gt;strategi_rekomendasi&lt;/div&gt;&lt;div&gt;alasan_rekomendasi&lt;/div&gt;&lt;div&gt;dibuat_pada&lt;/div&gt;&lt;div&gt;dikunci_pada&lt;/div&gt;&lt;div&gt;digantikan_pada&lt;/div&gt;&lt;div&gt;alasan_penggantian&lt;/div&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Helvetica;html=1;whiteSpace=wrap;" vertex="1" parent="e_launch_plans">
+          <mxGeometry x="0" y="30" width="300" height="178" as="geometry" />
+        </mxCell>
+        <mxCell id="e_approvals" value="approvals — Gerbang Persetujuan" style="swimlane;fontStyle=1;align=left;spacingLeft=8;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;swimlaneFillColor=#ffffff;fillColor=#fef3c7;strokeColor=#b45309;fontColor=#78350f;fontSize=12;swimlaneLine=1;rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1350" y="950" width="300" height="208" as="geometry" />
+        </mxCell>
+        <mxCell id="e_approvals_attrs" value="&lt;div style=&quot;font-family:Helvetica;font-size:11px;line-height:17px;color:#0f172a;text-align:left;&quot;&gt;&lt;div&gt;&lt;b&gt;◆ id&lt;/b&gt;&lt;/div&gt;&lt;div&gt;gerbang (1–3)&lt;/div&gt;&lt;div&gt;versi_kejadian&lt;/div&gt;&lt;div&gt;status&lt;/div&gt;&lt;div&gt;snapshot_hash&lt;/div&gt;&lt;div&gt;isi_persetujuan&lt;/div&gt;&lt;div&gt;dibuat_pada&lt;/div&gt;&lt;div&gt;diputuskan_pada&lt;/div&gt;&lt;div&gt;komentar_keputusan&lt;/div&gt;&lt;div&gt;alasan_pencabutan&lt;/div&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Helvetica;html=1;whiteSpace=wrap;" vertex="1" parent="e_approvals">
+          <mxGeometry x="0" y="30" width="300" height="178" as="geometry" />
+        </mxCell>
+        <mxCell id="e_audit_logs" value="audit_logs — Jejak Audit" style="swimlane;fontStyle=1;align=left;spacingLeft=8;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;swimlaneFillColor=#ffffff;fillColor=#f1f5f9;strokeColor=#475569;fontColor=#1e293b;fontSize=12;swimlaneLine=1;rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1350" y="1190" width="300" height="174" as="geometry" />
+        </mxCell>
+        <mxCell id="e_audit_logs_attrs" value="&lt;div style=&quot;font-family:Helvetica;font-size:11px;line-height:17px;color:#0f172a;text-align:left;&quot;&gt;&lt;div&gt;&lt;b&gt;◆ id&lt;/b&gt;&lt;/div&gt;&lt;div&gt;entitas&lt;/div&gt;&lt;div&gt;entitas_id&lt;/div&gt;&lt;div&gt;aksi&lt;/div&gt;&lt;div&gt;nilai_sebelum&lt;/div&gt;&lt;div&gt;nilai_sesudah&lt;/div&gt;&lt;div&gt;bukti&lt;/div&gt;&lt;div&gt;waktu&lt;/div&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Helvetica;html=1;whiteSpace=wrap;" vertex="1" parent="e_audit_logs">
+          <mxGeometry x="0" y="30" width="300" height="144" as="geometry" />
+        </mxCell>
+        <mxCell id="e_readiness_audits" value="readiness_audits — Audit Kesiapan" style="swimlane;fontStyle=1;align=left;spacingLeft=8;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;swimlaneFillColor=#ffffff;fillColor=#dcfce7;strokeColor=#15803d;fontColor=#14532d;fontSize=12;swimlaneLine=1;rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="2350" y="150" width="300" height="106" as="geometry" />
+        </mxCell>
+        <mxCell id="e_readiness_audits_attrs" value="&lt;div style=&quot;font-family:Helvetica;font-size:11px;line-height:17px;color:#0f172a;text-align:left;&quot;&gt;&lt;div&gt;&lt;b&gt;◆ id&lt;/b&gt;&lt;/div&gt;&lt;div&gt;lolos&lt;/div&gt;&lt;div&gt;temuan&lt;/div&gt;&lt;div&gt;ringkasan&lt;/div&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Helvetica;html=1;whiteSpace=wrap;" vertex="1" parent="e_readiness_audits">
+          <mxGeometry x="0" y="30" width="300" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="e_pricing_scenarios" value="pricing_scenarios — Skenario Harga" style="swimlane;fontStyle=1;align=left;spacingLeft=8;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;swimlaneFillColor=#ffffff;fillColor=#dcfce7;strokeColor=#15803d;fontColor=#14532d;fontSize=12;swimlaneLine=1;rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1950" y="150" width="300" height="276" as="geometry" />
+        </mxCell>
+        <mxCell id="e_pricing_scenarios_attrs" value="&lt;div style=&quot;font-family:Helvetica;font-size:11px;line-height:17px;color:#0f172a;text-align:left;&quot;&gt;&lt;div&gt;&lt;b&gt;◆ id&lt;/b&gt;&lt;/div&gt;&lt;div&gt;hpp&lt;/div&gt;&lt;div&gt;biaya_kemasan&lt;/div&gt;&lt;div&gt;ongkir_unit&lt;/div&gt;&lt;div&gt;asuransi&lt;/div&gt;&lt;div&gt;handling&lt;/div&gt;&lt;div&gt;fulfillment&lt;/div&gt;&lt;div&gt;landed_cost&lt;/div&gt;&lt;div&gt;reseller_price&lt;/div&gt;&lt;div&gt;srp&lt;/div&gt;&lt;div&gt;margin_brand_bps&lt;/div&gt;&lt;div&gt;margin_reseller_bps&lt;/div&gt;&lt;div&gt;meets_target&lt;/div&gt;&lt;div&gt;asumsi_tarif&lt;/div&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Helvetica;html=1;whiteSpace=wrap;" vertex="1" parent="e_pricing_scenarios">
+          <mxGeometry x="0" y="30" width="300" height="246" as="geometry" />
+        </mxCell>
+        <mxCell id="e_city_scores" value="city_scores — Skor Kota" style="swimlane;fontStyle=1;align=left;spacingLeft=8;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;swimlaneFillColor=#ffffff;fillColor=#dcfce7;strokeColor=#15803d;fontColor=#14532d;fontSize=12;swimlaneLine=1;rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="2750" y="150" width="300" height="106" as="geometry" />
+        </mxCell>
+        <mxCell id="e_city_scores_attrs" value="&lt;div style=&quot;font-family:Helvetica;font-size:11px;line-height:17px;color:#0f172a;text-align:left;&quot;&gt;&lt;div&gt;&lt;b&gt;◆ id&lt;/b&gt;&lt;/div&gt;&lt;div&gt;skor_total&lt;/div&gt;&lt;div&gt;rincian_faktor&lt;/div&gt;&lt;div&gt;alasan&lt;/div&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Helvetica;html=1;whiteSpace=wrap;" vertex="1" parent="e_city_scores">
+          <mxGeometry x="0" y="30" width="300" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="e_reseller_scores" value="reseller_scores — Skor Reseller" style="swimlane;fontStyle=1;align=left;spacingLeft=8;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;swimlaneFillColor=#ffffff;fillColor=#dcfce7;strokeColor=#15803d;fontColor=#14532d;fontSize=12;swimlaneLine=1;rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="2350" y="506" width="300" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="e_reseller_scores_attrs" value="&lt;div style=&quot;font-family:Helvetica;font-size:11px;line-height:17px;color:#0f172a;text-align:left;&quot;&gt;&lt;div&gt;&lt;b&gt;◆ id&lt;/b&gt;&lt;/div&gt;&lt;div&gt;skor_total&lt;/div&gt;&lt;div&gt;rincian_faktor&lt;/div&gt;&lt;div&gt;peringkat&lt;/div&gt;&lt;div&gt;direkomendasikan&lt;/div&gt;&lt;div&gt;alasan&lt;/div&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Helvetica;html=1;whiteSpace=wrap;" vertex="1" parent="e_reseller_scores">
+          <mxGeometry x="0" y="30" width="300" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="e_stock_allocations" value="stock_allocations — Alokasi Stok" style="swimlane;fontStyle=1;align=left;spacingLeft=8;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;swimlaneFillColor=#ffffff;fillColor=#dcfce7;strokeColor=#15803d;fontColor=#14532d;fontSize=12;swimlaneLine=1;rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1950" y="506" width="300" height="123" as="geometry" />
+        </mxCell>
+        <mxCell id="e_stock_allocations_attrs" value="&lt;div style=&quot;font-family:Helvetica;font-size:11px;line-height:17px;color:#0f172a;text-align:left;&quot;&gt;&lt;div&gt;&lt;b&gt;◆ id&lt;/b&gt;&lt;/div&gt;&lt;div&gt;qty&lt;/div&gt;&lt;div&gt;status&lt;/div&gt;&lt;div&gt;landed_cost&lt;/div&gt;&lt;div&gt;dibuat_pada&lt;/div&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Helvetica;html=1;whiteSpace=wrap;" vertex="1" parent="e_stock_allocations">
+          <mxGeometry x="0" y="30" width="300" height="93" as="geometry" />
+        </mxCell>
+        <mxCell id="e_launch_kits" value="launch_kits — Kit Peluncuran" style="swimlane;fontStyle=1;align=left;spacingLeft=8;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;swimlaneFillColor=#ffffff;fillColor=#dcfce7;strokeColor=#15803d;fontColor=#14532d;fontSize=12;swimlaneLine=1;rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="2750" y="506" width="300" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="e_launch_kits_attrs" value="&lt;div style=&quot;font-family:Helvetica;font-size:11px;line-height:17px;color:#0f172a;text-align:left;&quot;&gt;&lt;div&gt;&lt;b&gt;◆ id&lt;/b&gt;&lt;/div&gt;&lt;div&gt;versi&lt;/div&gt;&lt;div&gt;lokasi_berkas&lt;/div&gt;&lt;div&gt;checksum&lt;/div&gt;&lt;div&gt;status&lt;/div&gt;&lt;div&gt;dibuat_pada&lt;/div&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Helvetica;html=1;whiteSpace=wrap;" vertex="1" parent="e_launch_kits">
+          <mxGeometry x="0" y="30" width="300" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="e_outbox_messages" value="outbox_messages — Outbox (mock)" style="swimlane;fontStyle=1;align=left;spacingLeft=8;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;swimlaneFillColor=#ffffff;fillColor=#dcfce7;strokeColor=#15803d;fontColor=#14532d;fontSize=12;swimlaneLine=1;rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1950" y="750" width="300" height="174" as="geometry" />
+        </mxCell>
+        <mxCell id="e_outbox_messages_attrs" value="&lt;div style=&quot;font-family:Helvetica;font-size:11px;line-height:17px;color:#0f172a;text-align:left;&quot;&gt;&lt;div&gt;&lt;b&gt;◆ id&lt;/b&gt;&lt;/div&gt;&lt;div&gt;kanal&lt;/div&gt;&lt;div&gt;penerima_mock&lt;/div&gt;&lt;div&gt;subjek&lt;/div&gt;&lt;div&gt;isi_pesan&lt;/div&gt;&lt;div&gt;status&lt;/div&gt;&lt;div&gt;dibuat_pada&lt;/div&gt;&lt;div&gt;dikirim_pada&lt;/div&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Helvetica;html=1;whiteSpace=wrap;" vertex="1" parent="e_outbox_messages">
+          <mxGeometry x="0" y="30" width="300" height="144" as="geometry" />
+        </mxCell>
+        <mxCell id="e_sell_through" value="sell_through — Sell-through" style="swimlane;fontStyle=1;align=left;spacingLeft=8;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;swimlaneFillColor=#ffffff;fillColor=#dcfce7;strokeColor=#15803d;fontColor=#14532d;fontSize=12;swimlaneLine=1;rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="2350" y="750" width="300" height="106" as="geometry" />
+        </mxCell>
+        <mxCell id="e_sell_through_attrs" value="&lt;div style=&quot;font-family:Helvetica;font-size:11px;line-height:17px;color:#0f172a;text-align:left;&quot;&gt;&lt;div&gt;&lt;b&gt;◆ id&lt;/b&gt;&lt;/div&gt;&lt;div&gt;periode&lt;/div&gt;&lt;div&gt;unit_teralokasi&lt;/div&gt;&lt;div&gt;unit_terjual&lt;/div&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Helvetica;html=1;whiteSpace=wrap;" vertex="1" parent="e_sell_through">
+          <mxGeometry x="0" y="30" width="300" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="legend" value="&lt;div style=&quot;font-size:12px;font-weight:bold;color:#7c2d12;margin-bottom:6px;&quot;&gt;Legenda Notasi (Crow's Foot)&lt;/div&gt;&lt;div style=&quot;font-size:11px;line-height:19px;color:#1f2937;&quot;&gt;&lt;div&gt;&lt;b&gt;ERmandOne&lt;/b&gt; (||) &amp;nbsp;=&amp;nbsp; tepat satu (1)&lt;/div&gt;&lt;div&gt;&lt;b&gt;ERzeroToOne&lt;/b&gt; (o|) &amp;nbsp;=&amp;nbsp; nol atau satu (0..1)&lt;/div&gt;&lt;div&gt;&lt;b&gt;ERzeroToMany&lt;/b&gt; (o&amp;lt;) &amp;nbsp;=&amp;nbsp; nol atau banyak (0..N)&lt;/div&gt;&lt;div style=&quot;margin-top:6px;&quot;&gt;&lt;b&gt;◆&lt;/b&gt; = identifier unik (UID)&lt;/div&gt;&lt;div&gt;Tanpa tipe data, tanpa kolom FK (CDM)&lt;/div&gt;&lt;div&gt;Garis biru = master; ungu = rencana; hijau = artefak&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fillColor=#fff7ed;strokeColor=#fdba74;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="2750" y="750" width="300" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="notes" value="&lt;div style=&quot;font-size:12px;font-weight:bold;color:#065f46;margin-bottom:6px;&quot;&gt;Aturan Bisnis &amp; Catatan CDM&lt;/div&gt;&lt;div style=&quot;font-size:11px;line-height:18px;color:#1f2937;text-align:left;&quot;&gt;&lt;div&gt;1. Setiap artefak terikat pada satu &lt;b&gt;launch_plans&lt;/b&gt; (versi rencana). Rencana lama berstatus &lt;i&gt;superseded&lt;/i&gt; tidak diubah; replan membuat versi baru.&lt;/div&gt;&lt;div&gt;2. &lt;b&gt;approvals&lt;/b&gt; maksimal 3 gerbang aktif per rencana (gerbang 1–3); kunci (rencana, gerbang, versi_kejadian) sehingga riwayat versi kejadian dapat &gt;3 baris; satu approval non-terminal per (rencana, gerbang); &lt;b&gt;snapshot_hash&lt;/b&gt; berantai. Keputusan approve/reject hanya oleh &lt;b&gt;users&lt;/b&gt; berperan &lt;b&gt;owner&lt;/b&gt;.&lt;/div&gt;&lt;div&gt;3. Kunci alternatif: pricing_scenarios &amp;amp; readiness_audits unik per (rencana, produk, kota); city_scores unik per (rencana, kota); reseller_scores unik per (rencana, reseller); sell_through unik per (rencana, reseller, kota, produk, periode); reseller_terms unik per (rencana, reseller); launch_kits unik per (rencana, kota, versi).&lt;/div&gt;&lt;div&gt;4. Stok tersedia = products.stok − Σ stock_allocations.qty (status = reserved). Total reservasi tidak boleh melebihi pool ekspansi; keputusan stok memakai transaksi.&lt;/div&gt;&lt;div&gt;5. Uang disimpan sebagai rupiah integer; persentase sebagai basis points (bps). Semua angka dihitung deterministik oleh backend.&lt;/div&gt;&lt;div&gt;6. &lt;b&gt;urutan_kota&lt;/b&gt; (launch_plans), &lt;b&gt;isi_persetujuan&lt;/b&gt; (approvals), &lt;b&gt;rincian_faktor&lt;/b&gt;, &lt;b&gt;temuan&lt;/b&gt;, dan &lt;b&gt;nilai_sebelum/sesudah&lt;/b&gt; (audit) adalah atribut dokumen; direpresentasikan JSONB pada model fisik.&lt;/div&gt;&lt;div&gt;7. Semua relasi crow's foot dibaca dari entitas induk (satu) ke entitas anak (nol/banyak). Relasi opsional (0..1): users memutuskan approvals; users melakukan aksi audit_logs (aktor sistem/seed boleh kosong); launch_plans dicatat pada audit_logs; launch_plans menggantikan versi sebelumnya.&lt;/div&gt;&lt;div&gt;8. Lingkup: 21 entitas backend. Tabel milik AI Engineering (agent_runs, agent_steps, localizations) berada di luar CDM ini sesuai pembagian lingkup.&lt;/div&gt;&lt;div&gt;9. Enum status: product_documents.jenis_dokumen (bpom|halal|label|uji_kedaluwarsa|bukti_klaim), product_documents.status (valid|expired|missing|pending), launch_plans.status (draft|awaiting_approval|locked|superseded|rejected), approvals.status (pending|approved|rejected|revoked|superseded), stock_allocations.status (preview|reserved|released), launch_kits.status (generated|failed|superseded), outbox_messages.status (queued|sent_mock|superseded), reseller_terms.skema (komisi|konsinyasi), reseller_terms.status (draft|approved|superseded).&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=12;fillColor=#f0fdf4;strokeColor=#86efac;arcSize=4;" vertex="1" parent="1">
+          <mxGeometry x="1950" y="970" width="1480" height="300" as="geometry" />
+        </mxCell>
+        <mxCell id="r01" value="memiliki" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;strokeWidth=1.3;fontSize=9;fontColor=#334155;labelBackgroundColor=#ffffff;exitX=0.5000;exitY=1.0000;exitDx=0;exitDy=0;entryX=0.5000;entryY=0.0000;entryDx=0;entryDy=0;strokeColor=#475569;" edge="1" parent="1" source="e_brands" target="e_products">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r02" value="memiliki dokumen" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;strokeWidth=1.3;fontSize=9;fontColor=#334155;labelBackgroundColor=#ffffff;exitX=0.5000;exitY=1.0000;exitDx=0;exitDy=0;entryX=0.5000;entryY=0.0000;entryDx=0;entryDy=0;strokeColor=#475569;" edge="1" parent="1" source="e_products" target="e_product_documents">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r03" value="mendasari" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;strokeWidth=1.3;fontSize=9;fontColor=#334155;labelBackgroundColor=#ffffff;exitX=0.5000;exitY=1.0000;exitDx=0;exitDy=0;entryX=0.5000;entryY=0.0000;entryDx=0;entryDy=0;strokeColor=#475569;" edge="1" parent="1" source="e_knowledge_sources" target="e_city_requirements">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r04" value="memiliki persyaratan" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;strokeWidth=1.3;fontSize=9;fontColor=#334155;labelBackgroundColor=#ffffff;exitX=0.0000;exitY=0.4000;exitDx=0;exitDy=0;entryX=1.0000;entryY=0.4878;entryDx=0;entryDy=0;strokeColor=#475569;" edge="1" parent="1" source="e_cities" target="e_city_requirements">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="390" y="560" />
+              <mxPoint x="390" y="410" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r05" value="kota asal" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;strokeWidth=1.3;fontSize=9;fontColor=#334155;labelBackgroundColor=#ffffff;exitX=0.0000;exitY=0.5289;exitDx=0;exitDy=0;entryX=1.0000;entryY=0.1990;entryDx=0;entryDy=0;strokeColor=#475569;" edge="1" parent="1" source="e_cities" target="e_logistics_rates">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="760" y="589" />
+              <mxPoint x="760" y="760" />
+              <mxPoint x="730" y="760" />
+              <mxPoint x="730" y="838" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r06" value="kota tujuan" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;strokeWidth=1.3;fontSize=9;fontColor=#334155;labelBackgroundColor=#ffffff;exitX=0.0000;exitY=0.6800;exitDx=0;exitDy=0;entryX=1.0000;entryY=0.6545;entryDx=0;entryDy=0;strokeColor=#475569;" edge="1" parent="1" source="e_cities" target="e_logistics_rates">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="775" y="623" />
+              <mxPoint x="775" y="775" />
+              <mxPoint x="720" y="775" />
+              <mxPoint x="720" y="925" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r07" value="kota asal brand" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;strokeWidth=1.3;fontSize=9;fontColor=#334155;labelBackgroundColor=#ffffff;exitX=0.0000;exitY=0.1822;exitDx=0;exitDy=0;entryX=1.0000;entryY=0.6429;entryDx=0;entryDy=0;strokeColor=#475569;" edge="1" parent="1" source="e_cities" target="e_brands">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="750" y="511" />
+              <mxPoint x="750" y="240" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r08" value="berlokasi di" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;strokeWidth=1.3;fontSize=9;fontColor=#334155;labelBackgroundColor=#ffffff;exitX=0.5000;exitY=1.0000;exitDx=0;exitDy=0;entryX=0.5000;entryY=0.0000;entryDx=0;entryDy=0;strokeColor=#475569;" edge="1" parent="1" source="e_cities" target="e_resellers">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r09" value="membuat" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;strokeWidth=1.3;fontSize=9;fontColor=#334155;labelBackgroundColor=#ffffff;exitX=0.5000;exitY=1.0000;exitDx=0;exitDy=0;entryX=0.5000;entryY=0.0000;entryDx=0;entryDy=0;strokeColor=#475569;" edge="1" parent="1" source="e_users" target="e_launch_plans">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r10" value="direncanakan untuk" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;strokeWidth=1.3;fontSize=9;fontColor=#334155;labelBackgroundColor=#ffffff;exitX=1.0000;exitY=0.4286;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.3846;entryDx=0;entryDy=0;strokeColor=#475569;" edge="1" parent="1" source="e_brands" target="e_launch_plans">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1200" y="210" />
+              <mxPoint x="1200" y="730" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r11" value="menggantikan versi sebelumnya" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERzeroToOne;startFill=0;endArrow=ERzeroToOne;endFill=0;strokeWidth=1.3;fontSize=9;fontColor=#334155;labelBackgroundColor=#ffffff;exitX=0.0000;exitY=0.2885;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.7692;entryDx=0;entryDy=0;strokeColor=#6d28d9;" edge="1" parent="1" source="e_launch_plans" target="e_launch_plans">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1300" y="710" />
+              <mxPoint x="1300" y="810" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r12" value="memiliki gerbang (maks. 3)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;strokeWidth=1.3;fontSize=9;fontColor=#334155;labelBackgroundColor=#ffffff;exitX=0.5000;exitY=1.0000;exitDx=0;exitDy=0;entryX=0.5000;entryY=0.0000;entryDx=0;entryDy=0;strokeColor=#b45309;" edge="1" parent="1" source="e_launch_plans" target="e_approvals">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r13" value="memutuskan (owner)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERzeroToOne;startFill=0;endArrow=ERzeroToMany;endFill=0;strokeWidth=1.3;fontSize=9;fontColor=#334155;labelBackgroundColor=#ffffff;exitX=0.0000;exitY=0.4717;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.2163;entryDx=0;entryDy=0;strokeColor=#b45309;" edge="1" parent="1" source="e_users" target="e_approvals">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1270" y="460" />
+              <mxPoint x="1270" y="995" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r14" value="melakukan aksi" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERzeroToOne;startFill=0;endArrow=ERzeroToMany;endFill=0;strokeWidth=1.3;fontSize=9;fontColor=#334155;labelBackgroundColor=#ffffff;exitX=0.0000;exitY=0.8019;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.2586;entryDx=0;entryDy=0;strokeColor=#475569;" edge="1" parent="1" source="e_users" target="e_audit_logs">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1240" y="495" />
+              <mxPoint x="1240" y="1235" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r15" value="dicatat pada (opsional)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERzeroToOne;startFill=0;endArrow=ERzeroToMany;endFill=0;strokeWidth=1.3;fontSize=9;fontColor=#334155;labelBackgroundColor=#ffffff;exitX=0.0000;exitY=0.8654;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.6609;entryDx=0;entryDy=0;strokeColor=#475569;" edge="1" parent="1" source="e_launch_plans" target="e_audit_logs">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1330" y="830" />
+              <mxPoint x="1330" y="1305" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r16" value="diaudit dalam" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;strokeWidth=1.3;fontSize=9;fontColor=#334155;labelBackgroundColor=#ffffff;exitX=1.0000;exitY=0.2115;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.6604;entryDx=0;entryDy=0;strokeColor=#0f766e;" edge="1" parent="1" source="e_launch_plans" target="e_readiness_audits">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1700" y="694" />
+              <mxPoint x="1700" y="494" />
+              <mxPoint x="2272" y="494" />
+              <mxPoint x="2272" y="220" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r17" value="diperiksa kesiapannya" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;strokeWidth=1.3;fontSize=9;fontColor=#334155;labelBackgroundColor=#ffffff;exitX=1.0000;exitY=0.0721;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.8019;entryDx=0;entryDy=0;strokeColor=#0f766e;" edge="1" parent="1" source="e_products" target="e_readiness_audits">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1848" y="345" />
+              <mxPoint x="1848" y="466" />
+              <mxPoint x="2282" y="466" />
+              <mxPoint x="2282" y="235" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r18" value="dihitung harganya" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;strokeWidth=1.3;fontSize=9;fontColor=#334155;labelBackgroundColor=#ffffff;exitX=1.0000;exitY=0.1538;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.5072;entryDx=0;entryDy=0;strokeColor=#0f766e;" edge="1" parent="1" source="e_products" target="e_pricing_scenarios">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1798" y="362" />
+              <mxPoint x="1798" y="290" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r19" value="dialokasikan" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;strokeWidth=1.3;fontSize=9;fontColor=#334155;labelBackgroundColor=#ffffff;exitX=1.0000;exitY=0.2356;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.2358;entryDx=0;entryDy=0;strokeColor=#0f766e;" edge="1" parent="1" source="e_products" target="e_stock_allocations">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1804" y="379" />
+              <mxPoint x="1804" y="535" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r20" value="terjual sebagai" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;strokeWidth=1.3;fontSize=9;fontColor=#334155;labelBackgroundColor=#ffffff;exitX=1.0000;exitY=0.3173;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.8491;entryDx=0;entryDy=0;strokeColor=#0f766e;" edge="1" parent="1" source="e_products" target="e_sell_through">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1856" y="396" />
+              <mxPoint x="1856" y="740" />
+              <mxPoint x="2262" y="740" />
+              <mxPoint x="2262" y="840" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r21" value="dihitung di" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;strokeWidth=1.3;fontSize=9;fontColor=#334155;labelBackgroundColor=#ffffff;exitX=1.0000;exitY=0.2667;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.5797;entryDx=0;entryDy=0;strokeColor=#0f766e;" edge="1" parent="1" source="e_cities" target="e_pricing_scenarios">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1820" y="530" />
+              <mxPoint x="1820" y="310" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r22" value="berlaku di" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;strokeWidth=1.3;fontSize=9;fontColor=#334155;labelBackgroundColor=#ffffff;exitX=1.0000;exitY=0.3333;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.5660;entryDx=0;entryDy=0;strokeColor=#0f766e;" edge="1" parent="1" source="e_cities" target="e_readiness_audits">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1880" y="545" />
+              <mxPoint x="1880" y="480" />
+              <mxPoint x="2292" y="480" />
+              <mxPoint x="2292" y="210" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r23" value="dinilai dalam" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;strokeWidth=1.3;fontSize=9;fontColor=#334155;labelBackgroundColor=#ffffff;exitX=1.0000;exitY=0.4000;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.4717;entryDx=0;entryDy=0;strokeColor=#0f766e;" edge="1" parent="1" source="e_cities" target="e_city_scores">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1888" y="560" />
+              <mxPoint x="1888" y="452" />
+              <mxPoint x="2670" y="452" />
+              <mxPoint x="2670" y="200" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r24" value="berlokasi di" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;strokeWidth=1.3;fontSize=9;fontColor=#334155;labelBackgroundColor=#ffffff;exitX=1.0000;exitY=0.4667;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.5610;entryDx=0;entryDy=0;strokeColor=#0f766e;" edge="1" parent="1" source="e_cities" target="e_stock_allocations">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1830" y="575" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r25" value="memiliki kit" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;strokeWidth=1.3;fontSize=9;fontColor=#334155;labelBackgroundColor=#ffffff;exitX=1.0000;exitY=0.5333;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.5286;entryDx=0;entryDy=0;strokeColor=#0f766e;" edge="1" parent="1" source="e_cities" target="e_launch_kits">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1896" y="590" />
+              <mxPoint x="1896" y="680" />
+              <mxPoint x="2694" y="680" />
+              <mxPoint x="2694" y="580" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r26" value="terjual di" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;strokeWidth=1.3;fontSize=9;fontColor=#334155;labelBackgroundColor=#ffffff;exitX=1.0000;exitY=0.6000;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.2830;entryDx=0;entryDy=0;strokeColor=#0f766e;" edge="1" parent="1" source="e_cities" target="e_sell_through">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1904" y="605" />
+              <mxPoint x="1904" y="704" />
+              <mxPoint x="2322" y="704" />
+              <mxPoint x="2322" y="780" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r27" value="dinilai dalam" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;strokeWidth=1.3;fontSize=9;fontColor=#334155;labelBackgroundColor=#ffffff;exitX=1.0000;exitY=0.2019;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.3143;entryDx=0;entryDy=0;strokeColor=#0f766e;" edge="1" parent="1" source="e_resellers" target="e_reseller_scores">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1864" y="872" />
+              <mxPoint x="1864" y="656" />
+              <mxPoint x="2302" y="656" />
+              <mxPoint x="2302" y="550" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r28" value="menerima alokasi" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;strokeWidth=1.3;fontSize=9;fontColor=#334155;labelBackgroundColor=#ffffff;exitX=1.0000;exitY=0.2788;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.7642;entryDx=0;entryDy=0;strokeColor=#0f766e;" edge="1" parent="1" source="e_resellers" target="e_stock_allocations">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1840" y="888" />
+              <mxPoint x="1840" y="600" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r29" value="menerima pesan" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;strokeWidth=1.3;fontSize=9;fontColor=#334155;labelBackgroundColor=#ffffff;exitX=1.0000;exitY=0.3558;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.4598;entryDx=0;entryDy=0;strokeColor=#0f766e;" edge="1" parent="1" source="e_resellers" target="e_outbox_messages">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1816" y="904" />
+              <mxPoint x="1816" y="830" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r30" value="melaporkan penjualan" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;strokeWidth=1.3;fontSize=9;fontColor=#334155;labelBackgroundColor=#ffffff;exitX=1.0000;exitY=0.4327;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.6604;entryDx=0;entryDy=0;strokeColor=#0f766e;" edge="1" parent="1" source="e_resellers" target="e_sell_through">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1872" y="920" />
+              <mxPoint x="1872" y="728" />
+              <mxPoint x="2340" y="728" />
+              <mxPoint x="2340" y="820" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r31" value="menyusun harga" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;strokeWidth=1.3;fontSize=9;fontColor=#334155;labelBackgroundColor=#ffffff;exitX=1.0000;exitY=0.0577;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.3986;entryDx=0;entryDy=0;strokeColor=#0f766e;" edge="1" parent="1" source="e_launch_plans" target="e_pricing_scenarios">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1720" y="662" />
+              <mxPoint x="1720" y="260" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r32" value="merencanakan alokasi" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;strokeWidth=1.3;fontSize=9;fontColor=#334155;labelBackgroundColor=#ffffff;exitX=1.0000;exitY=0.1346;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.4390;entryDx=0;entryDy=0;strokeColor=#0f766e;" edge="1" parent="1" source="e_launch_plans" target="e_stock_allocations">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1744" y="678" />
+              <mxPoint x="1744" y="560" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r33" value="menghasilkan pesan" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;strokeWidth=1.3;fontSize=9;fontColor=#334155;labelBackgroundColor=#ffffff;exitX=1.0000;exitY=0.8654;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.2299;entryDx=0;entryDy=0;strokeColor=#0f766e;" edge="1" parent="1" source="e_launch_plans" target="e_outbox_messages">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1900" y="830" />
+              <mxPoint x="1900" y="790" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r34" value="menilai kota" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;strokeWidth=1.3;fontSize=9;fontColor=#334155;labelBackgroundColor=#ffffff;exitX=1.0000;exitY=0.2885;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.2830;entryDx=0;entryDy=0;strokeColor=#0f766e;" edge="1" parent="1" source="e_launch_plans" target="e_city_scores">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1732" y="710" />
+              <mxPoint x="1732" y="438" />
+              <mxPoint x="2682" y="438" />
+              <mxPoint x="2682" y="180" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r35" value="menilai reseller" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;strokeWidth=1.3;fontSize=9;fontColor=#334155;labelBackgroundColor=#ffffff;exitX=1.0000;exitY=0.3654;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.3857;entryDx=0;entryDy=0;strokeColor=#0f766e;" edge="1" parent="1" source="e_launch_plans" target="e_reseller_scores">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1784" y="726" />
+              <mxPoint x="1784" y="668" />
+              <mxPoint x="2312" y="668" />
+              <mxPoint x="2312" y="560" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r36" value="menghasilkan kit" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;strokeWidth=1.3;fontSize=9;fontColor=#334155;labelBackgroundColor=#ffffff;exitX=1.0000;exitY=0.6731;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.4571;entryDx=0;entryDy=0;strokeColor=#0f766e;" edge="1" parent="1" source="e_launch_plans" target="e_launch_kits">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1756" y="790" />
+              <mxPoint x="1756" y="692" />
+              <mxPoint x="2706" y="692" />
+              <mxPoint x="2706" y="570" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r37" value="memantau sell-through" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;strokeWidth=1.3;fontSize=9;fontColor=#334155;labelBackgroundColor=#ffffff;exitX=1.0000;exitY=0.7885;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.4717;entryDx=0;entryDy=0;strokeColor=#0f766e;" edge="1" parent="1" source="e_launch_plans" target="e_sell_through">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1772" y="814" />
+              <mxPoint x="1772" y="716" />
+              <mxPoint x="2332" y="716" />
+              <mxPoint x="2332" y="800" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r38" value="menetapkan skema" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;strokeWidth=1.3;fontSize=9;fontColor=#334155;labelBackgroundColor=#ffffff;exitX=1.0000;exitY=0.2000;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.5000;entryDx=0;entryDy=0;strokeColor=#6d28d9;" edge="1" parent="1" source="e_launch_plans" target="e_reseller_terms">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2300" y="692" />
+              <mxPoint x="2300" y="362" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r39" value="memiliki skema" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;strokeWidth=1.3;fontSize=9;fontColor=#334155;labelBackgroundColor=#ffffff;exitX=1.0000;exitY=0.5000;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.8000;entryDx=0;entryDy=0;strokeColor=#1d4ed8;" edge="1" parent="1" source="e_resellers" target="e_reseller_terms">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2290" y="934" />
+              <mxPoint x="2290" y="398" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="relations" name="Daftar Relasi &amp; Aturan">
+    <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2600" pageHeight="1340" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="rel_table" value="&lt;div style=&quot;font-size:20px;font-weight:bold;color:#0f172a;margin-bottom:4px;&quot;&gt;CDM — Daftar Relasi (39)&lt;/div&gt;&lt;div style=&quot;font-size:11px;color:#475569;margin-bottom:10px;&quot;&gt;Notasi: entitas induk (kardinalitas) — (kardinalitas) entitas anak. Dibaca: entitas induk memiliki sejumlah entitas anak sesuai kardinalitas.&lt;/div&gt;&lt;table style=&quot;border-collapse:collapse;font-size:11px;width:100%;&quot;&gt;&lt;tr style=&quot;background:#e2e8f0;&quot;&gt;&lt;th&gt;#&lt;/th&gt;&lt;th&gt;Entitas Induk&lt;/th&gt;&lt;th&gt;Kardinalitas&lt;/th&gt;&lt;th&gt;Entitas Anak&lt;/th&gt;&lt;th&gt;Makna Relasi&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;1&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;brands&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;text-align:center;'&gt;1 — 0..N&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;products&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;memiliki&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;2&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;products&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;text-align:center;'&gt;1 — 0..N&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;product_documents&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;memiliki dokumen&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;3&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;knowledge_sources&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;text-align:center;'&gt;1 — 0..N&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;city_requirements&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;mendasari&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;4&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;cities&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;text-align:center;'&gt;1 — 0..N&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;city_requirements&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;memiliki persyaratan&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;5&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;cities&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;text-align:center;'&gt;1 — 0..N&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;logistics_rates&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;kota asal&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;6&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;cities&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;text-align:center;'&gt;1 — 0..N&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;logistics_rates&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;kota tujuan&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;7&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;cities&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;text-align:center;'&gt;1 — 0..N&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;brands&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;kota asal brand&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;8&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;cities&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;text-align:center;'&gt;1 — 0..N&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;resellers&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;berlokasi di&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;9&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;users&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;text-align:center;'&gt;1 — 0..N&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;launch_plans&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;membuat&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;10&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;brands&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;text-align:center;'&gt;1 — 0..N&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;launch_plans&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;direncanakan untuk&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;11&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;launch_plans&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;text-align:center;'&gt;0..1 — 0..1&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;launch_plans&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;menggantikan versi sebelumnya&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;12&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;launch_plans&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;text-align:center;'&gt;1 — 0..N&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;approvals&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;memiliki gerbang (maks. 3)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;13&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;users&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;text-align:center;'&gt;0..1 — 0..N&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;approvals&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;memutuskan (owner)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;14&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;users&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;text-align:center;'&gt;0..1 — 0..N&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;audit_logs&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;melakukan aksi&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;15&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;launch_plans&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;text-align:center;'&gt;0..1 — 0..N&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;audit_logs&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;dicatat pada (opsional)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;16&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;launch_plans&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;text-align:center;'&gt;1 — 0..N&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;readiness_audits&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;diaudit dalam&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;17&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;products&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;text-align:center;'&gt;1 — 0..N&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;readiness_audits&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;diperiksa kesiapannya&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;18&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;products&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;text-align:center;'&gt;1 — 0..N&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;pricing_scenarios&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;dihitung harganya&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;19&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;products&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;text-align:center;'&gt;1 — 0..N&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;stock_allocations&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;dialokasikan&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;20&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;products&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;text-align:center;'&gt;1 — 0..N&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;sell_through&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;terjual sebagai&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;21&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;cities&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;text-align:center;'&gt;1 — 0..N&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;pricing_scenarios&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;dihitung di&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;22&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;cities&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;text-align:center;'&gt;1 — 0..N&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;readiness_audits&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;berlaku di&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;23&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;cities&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;text-align:center;'&gt;1 — 0..N&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;city_scores&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;dinilai dalam&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;24&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;cities&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;text-align:center;'&gt;1 — 0..N&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;stock_allocations&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;berlokasi di&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;25&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;cities&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;text-align:center;'&gt;1 — 0..N&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;launch_kits&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;memiliki kit&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;26&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;cities&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;text-align:center;'&gt;1 — 0..N&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;sell_through&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;terjual di&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;27&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;resellers&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;text-align:center;'&gt;1 — 0..N&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;reseller_scores&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;dinilai dalam&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;28&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;resellers&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;text-align:center;'&gt;1 — 0..N&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;stock_allocations&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;menerima alokasi&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;29&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;resellers&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;text-align:center;'&gt;1 — 0..N&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;outbox_messages&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;menerima pesan&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;30&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;resellers&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;text-align:center;'&gt;1 — 0..N&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;sell_through&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;melaporkan penjualan&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;31&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;launch_plans&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;text-align:center;'&gt;1 — 0..N&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;pricing_scenarios&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;menyusun harga&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;32&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;launch_plans&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;text-align:center;'&gt;1 — 0..N&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;stock_allocations&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;merencanakan alokasi&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;33&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;launch_plans&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;text-align:center;'&gt;1 — 0..N&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;outbox_messages&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;menghasilkan pesan&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;34&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;launch_plans&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;text-align:center;'&gt;1 — 0..N&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;city_scores&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;menilai kota&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;35&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;launch_plans&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;text-align:center;'&gt;1 — 0..N&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;reseller_scores&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;menilai reseller&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;36&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;launch_plans&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;text-align:center;'&gt;1 — 0..N&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;launch_kits&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;menghasilkan kit&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;37&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;launch_plans&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;text-align:center;'&gt;1 — 0..N&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;sell_through&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;memantau sell-through&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;38&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;launch_plans&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;text-align:center;'&gt;1 — 0..N&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;reseller_terms&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;menetapkan skema&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;39&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;resellers&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;text-align:center;'&gt;1 — 0..N&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;reseller_terms&lt;/b&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;memiliki skema&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=10;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="40" y="30" width="1500" height="920" as="geometry" />
+        </mxCell>
+        <mxCell id="ent_table" value="&lt;div style=&quot;font-size:20px;font-weight:bold;color:#0f172a;margin-bottom:4px;&quot;&gt;Kamus Entitas (21)&lt;/div&gt;&lt;div style=&quot;font-size:11px;color:#475569;margin-bottom:10px;&quot;&gt;◆ = identifier unik (UID). Atribut relasi (FK) tidak ditampilkan pada CDM.&lt;/div&gt;&lt;table style=&quot;border-collapse:collapse;font-size:11px;width:100%;&quot;&gt;&lt;tr style=&quot;background:#e2e8f0;&quot;&gt;&lt;th&gt;Entitas&lt;/th&gt;&lt;th&gt;Atribut&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;vertical-align:top;'&gt;&lt;b&gt;users&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:10px;color:#64748b;'&gt;Pengguna&lt;/span&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;◆ id&lt;/b&gt;, email, nama, peran (owner|admin|viewer)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;vertical-align:top;'&gt;&lt;b&gt;brands&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:10px;color:#64748b;'&gt;Brand&lt;/span&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;◆ id&lt;/b&gt;, nama_brand, target_margin_brand_bps, margin_reseller_min_bps, margin_reseller_max_bps, catatan&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;vertical-align:top;'&gt;&lt;b&gt;cities&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:10px;color:#64748b;'&gt;Kota&lt;/span&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;◆ id&lt;/b&gt;, nama_kota, provinsi, pulau, is_origin, skor_permintaan, skor_kompetisi, skor_kekuatan_kanal, skor_kepadatan_mitra, skor_keterjangkauan_logistik, catatan&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;vertical-align:top;'&gt;&lt;b&gt;products&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:10px;color:#64748b;'&gt;Produk (SKU)&lt;/span&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;◆ id&lt;/b&gt;, sku, nama_produk, kategori, hpp, packaging_cost, berat_gram, masa_simpan_hari, stok, teks_klaim&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;vertical-align:top;'&gt;&lt;b&gt;product_documents&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:10px;color:#64748b;'&gt;Dokumen Produk&lt;/span&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;◆ id&lt;/b&gt;, jenis_dokumen, status, nomor_dokumen_mock, berlaku_sampai, catatan&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;vertical-align:top;'&gt;&lt;b&gt;knowledge_sources&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:10px;color:#64748b;'&gt;Sumber Aturan&lt;/span&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;◆ id&lt;/b&gt;, topik, judul, ringkasan_aturan, tipe_sumber, versi, catatan&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;vertical-align:top;'&gt;&lt;b&gt;city_requirements&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:10px;color:#64748b;'&gt;Persyaratan Kota&lt;/span&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;◆ id&lt;/b&gt;, jenis_aturan, deskripsi, wajib, catatan&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;vertical-align:top;'&gt;&lt;b&gt;logistics_rates&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:10px;color:#64748b;'&gt;Tarif Logistik (mock)&lt;/span&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;◆ id&lt;/b&gt;, versi_tarif, tarif_per_kg, minimum_charge, asuransi_bps, handling_fee, lead_time_hari, aktif, label_sumber&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;vertical-align:top;'&gt;&lt;b&gt;resellers&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:10px;color:#64748b;'&gt;Calon Reseller&lt;/span&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;◆ id&lt;/b&gt;, nama_reseller, tipe, kapasitas_unit_per_bulan, rekam_jejak, ketersediaan_gudang, termin_pembayaran_hari, responsivitas, kontak_mock, status&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;vertical-align:top;'&gt;&lt;b&gt;reseller_terms&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:10px;color:#64748b;'&gt;Skema Reseller&lt;/span&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;◆ id&lt;/b&gt;, skema (komisi|konsinyasi), komisi_bps, catatan, status (draft|approved|superseded)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;vertical-align:top;'&gt;&lt;b&gt;launch_plans&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:10px;color:#64748b;'&gt;Rencana Peluncuran&lt;/span&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;◆ id&lt;/b&gt;, versi, status, urutan_kota, strategi_rekomendasi, alasan_rekomendasi, dibuat_pada, dikunci_pada, digantikan_pada, alasan_penggantian&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;vertical-align:top;'&gt;&lt;b&gt;approvals&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:10px;color:#64748b;'&gt;Gerbang Persetujuan&lt;/span&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;◆ id&lt;/b&gt;, gerbang (1–3), versi_kejadian, status, snapshot_hash, isi_persetujuan, dibuat_pada, diputuskan_pada, komentar_keputusan, alasan_pencabutan&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;vertical-align:top;'&gt;&lt;b&gt;audit_logs&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:10px;color:#64748b;'&gt;Jejak Audit&lt;/span&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;◆ id&lt;/b&gt;, entitas, entitas_id, aksi, nilai_sebelum, nilai_sesudah, bukti, waktu&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;vertical-align:top;'&gt;&lt;b&gt;readiness_audits&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:10px;color:#64748b;'&gt;Audit Kesiapan&lt;/span&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;◆ id&lt;/b&gt;, lolos, temuan, ringkasan&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;vertical-align:top;'&gt;&lt;b&gt;pricing_scenarios&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:10px;color:#64748b;'&gt;Skenario Harga&lt;/span&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;◆ id&lt;/b&gt;, hpp, biaya_kemasan, ongkir_unit, asuransi, handling, fulfillment, landed_cost, reseller_price, srp, margin_brand_bps, margin_reseller_bps, meets_target, asumsi_tarif&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;vertical-align:top;'&gt;&lt;b&gt;city_scores&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:10px;color:#64748b;'&gt;Skor Kota&lt;/span&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;◆ id&lt;/b&gt;, skor_total, rincian_faktor, alasan&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;vertical-align:top;'&gt;&lt;b&gt;reseller_scores&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:10px;color:#64748b;'&gt;Skor Reseller&lt;/span&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;◆ id&lt;/b&gt;, skor_total, rincian_faktor, peringkat, direkomendasikan, alasan&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;vertical-align:top;'&gt;&lt;b&gt;stock_allocations&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:10px;color:#64748b;'&gt;Alokasi Stok&lt;/span&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;◆ id&lt;/b&gt;, qty, status, landed_cost, dibuat_pada&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;vertical-align:top;'&gt;&lt;b&gt;launch_kits&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:10px;color:#64748b;'&gt;Kit Peluncuran&lt;/span&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;◆ id&lt;/b&gt;, versi, lokasi_berkas, checksum, status, dibuat_pada&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;vertical-align:top;'&gt;&lt;b&gt;outbox_messages&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:10px;color:#64748b;'&gt;Outbox (mock)&lt;/span&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;◆ id&lt;/b&gt;, kanal, penerima_mock, subjek, isi_pesan, status, dibuat_pada, dikirim_pada&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;vertical-align:top;'&gt;&lt;b&gt;sell_through&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:10px;color:#64748b;'&gt;Sell-through&lt;/span&gt;&lt;/td&gt;&lt;td style='padding:3px 6px;border:1px solid #cbd5e1;'&gt;&lt;b&gt;◆ id&lt;/b&gt;, periode, unit_teralokasi, unit_terjual&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=10;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1600" y="30" width="950" height="920" as="geometry" />
+        </mxCell>
+        <mxCell id="rules" value="&lt;div style=&quot;font-size:16px;font-weight:bold;color:#0f172a;margin-bottom:8px;&quot;&gt;Aturan Bisnis &amp; Catatan&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:21px;color:#1f2937;&quot;&gt;&lt;div&gt;1. Setiap artefak terikat pada satu &lt;b&gt;launch_plans&lt;/b&gt; (versi rencana). Replan membuat versi baru; rencana lama berstatus &lt;i&gt;superseded&lt;/i&gt; dan tidak diubah.&lt;/div&gt;&lt;div&gt;2. &lt;b&gt;approvals&lt;/b&gt; maksimal 3 gerbang aktif per rencana (gerbang 1–3); kunci (rencana, gerbang, versi_kejadian) sehingga riwayat versi kejadian dapat &gt;3 baris; satu approval non-terminal per (rencana, gerbang); &lt;b&gt;snapshot_hash&lt;/b&gt; berantai; approve/reject hanya oleh &lt;b&gt;users&lt;/b&gt; berperan &lt;b&gt;owner&lt;/b&gt;.&lt;/div&gt;&lt;div&gt;3. Kunci alternatif: pricing_scenarios &amp;amp; readiness_audits unik per (rencana, produk, kota); city_scores unik per (rencana, kota); reseller_scores unik per (rencana, reseller); sell_through unik per (rencana, reseller, kota, produk, periode); reseller_terms unik per (rencana, reseller); launch_kits unik per (rencana, kota, versi).&lt;/div&gt;&lt;div&gt;4. Stok tersedia = products.stok − Σ stock_allocations.qty (status = reserved). Total reservasi ≤ pool ekspansi dan diproses dalam transaksi.&lt;/div&gt;&lt;div&gt;5. Uang = rupiah integer; persentase = basis points (bps); semua perhitungan deterministik di backend.&lt;/div&gt;&lt;div&gt;6. Atribut dokumen (JSONB pada model fisik): launch_plans.urutan_kota, approvals.isi_persetujuan, pricing_scenarios.asumsi_tarif, rincian_faktor, temuan, nilai_sebelum/sesudah, bukti.&lt;/div&gt;&lt;div&gt;7. Relasi opsional: users (0..1) memutuskan approvals; users (0..1) melakukan aksi audit_logs (aktor sistem/seed boleh kosong); launch_plans (0..1) dicatat pada audit_logs; launch_plans (0..1) menggantikan launch_plans sebelumnya.&lt;/div&gt;&lt;div&gt;8. Lingkup: 21 entitas backend. Tabel AI Engineering (agent_runs, agent_steps, localizations) di luar CDM ini.&lt;/div&gt;&lt;div&gt;9. Enum status: product_documents.jenis_dokumen (bpom|halal|label|uji_kedaluwarsa|bukti_klaim), product_documents.status (valid|expired|missing|pending), launch_plans.status (draft|awaiting_approval|locked|superseded|rejected), approvals.status (pending|approved|rejected|revoked|superseded), stock_allocations.status (preview|reserved|released), launch_kits.status (generated|failed|superseded), outbox_messages.status (queued|sent_mock|superseded), reseller_terms.skema (komisi|konsinyasi), reseller_terms.status (draft|approved|superseded).&lt;/div&gt;&lt;/div&gt;" style="rounded=1;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=14;fillColor=#f8fafc;strokeColor=#cbd5e1;arcSize=2;" vertex="1" parent="1">
+          <mxGeometry x="40" y="980" width="2510" height="310" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
